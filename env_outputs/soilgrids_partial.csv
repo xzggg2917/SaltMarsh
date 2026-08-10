@@ -1,0 +1,2175 @@
+study_id,site_id,core_id,pH,Clay
+AU_NatSoil,AU_399_BAC_T481,M1707,51.0,303.0
+AU_NatSoil,AU_399_REG_T276,M1708,53.0,198.0
+AU_NatSoil,AU_399_REG_T360,M1709,56.0,222.0
+Abbott_et_al_2019,1983,1983-1,58.0,386.0
+Abbott_et_al_2019,1983,1983-2,,
+Abbott_et_al_2019,1983,1983-3,,
+Abbott_et_al_2019,1983,1983-4,58.0,377.0
+Abbott_et_al_2019,1983,1983-5,,
+Abbott_et_al_2019,1983,1983-6,58.0,375.0
+Abbott_et_al_2019,1996,1996-1,56.0,358.0
+Abbott_et_al_2019,1996,1996-2,56.0,358.0
+Abbott_et_al_2019,1996,1996-3,57.0,360.0
+Abbott_et_al_2019,1996,1996-4,57.0,360.0
+Abbott_et_al_2019,1996,1996-5,58.0,377.0
+Abbott_et_al_2019,1996,1996-6,58.0,377.0
+Abbott_et_al_2019,C1,C1-1,,
+Abbott_et_al_2019,C1,C1-2,,
+Abbott_et_al_2019,C1,C1-3,,
+Abbott_et_al_2019,C1,C1-4,,
+Abbott_et_al_2019,C1,C1-5,,
+Abbott_et_al_2019,C1,C1-6,,
+Abbott_et_al_2019,C3,C3-1,,
+Abbott_et_al_2019,C3,C3-2,,
+Abbott_et_al_2019,C3,C3-3,,
+Abbott_et_al_2019,C3,C3-4,,
+Abbott_et_al_2019,C3,C3-5,,
+Abbott_et_al_2019,C3,C3-6,,
+Abbott_et_al_2019,C2,C2-1,,
+Abbott_et_al_2019,C2,C2-2,,
+Abbott_et_al_2019,C2,C2-3,,
+Abbott_et_al_2019,C2,C2-4,,
+Abbott_et_al_2019,C2,C2-5,,
+Abbott_et_al_2019,C2,C2-6,,
+Abbott_et_al_2019,C4,C4-1,,
+Abbott_et_al_2019,C4,C4-2,,
+Abbott_et_al_2019,C4,C4-3,,
+Abbott_et_al_2019,C5,C5-1,,
+Abbott_et_al_2019,C5,C5-2,,
+Abbott_et_al_2019,C5,C5-3,,
+Abbott_et_al_2019,NR1,NR1-1,,
+Abbott_et_al_2019,NR1,NR1-2,58.0,348.0
+Abbott_et_al_2019,NR1,NR1-3,57.0,352.0
+Abbott_et_al_2019,NR2,NR2-1,,
+Abbott_et_al_2019,NR2,NR2-2,58.0,338.0
+Abbott_et_al_2019,NR2,NR2-3,,
+Abino_et_al_2014,ACA14 Average,M0172,56.0,367.0
+Adaime_1978,Cananéia / Pta. Arrozal,MC 18,,
+Adame_et_al_2013,MFA13 Isla Pitaya,M0173,70.0,354.0
+Adame_et_al_2013,MFA13 Cayo Culebra,M0174,,
+Adame_et_al_2013,MFA13 Hualaxtoc,M0175,,
+Adame_et_al_2013,MFA13 Laguna Negra,M0176,,
+Adame_et_al_2013,MFA13 Laguna Xamach,M0177,,
+Adame_et_al_2013,MFA13 La Raya,M0178,,
+Adame_et_al_2013,MFA13 El Playon,M0179,,
+Adame_et_al_2013,Sian kaan Tular 1,Tul1S1,,
+Adame_et_al_2013,Sian kaan Tular 1,Tul1S2,,
+Adame_et_al_2013,Sian kaan Tular 1,Tul1S3,,
+Adame_et_al_2013,Sian kaan Tular 1,Tul1S4,,
+Adame_et_al_2013,Sian kaan Tular 1,Tul1S5,,
+Adame_et_al_2013,Sian kaan Tular 1,Tul1S6,,
+Adame_et_al_2015,MFA15 Panzacola,M0355,63.0,192.0
+Adame_et_al_2015,MFA15 Teculapa,M0356,,
+Adame_et_al_2015,MFA15 Paixtalon,M0357,,
+Adame_et_al_2015,MFA15 Esterillo,M0358,,
+Adame_et_al_2015,MFA15 Santa Chila,M0359,63.0,198.0
+Adame_et_al_2015,MFA15 Zacapulco,M0360,63.0,217.0
+Adame_et_al_2015,MFA15 Las Palmas,M0361,63.0,204.0
+Adame_et_al_2015,La Encrucijada,Encrucijada 1,64.0,230.0
+Adame_et_al_2015,La Encrucijada,Encrucijada 2,65.0,258.0
+Adame_et_al_2015,La Encrucijada,Encrucijada 3,65.0,258.0
+Adame_et_al_2015,La Encrucijada,Encrucijada 4,65.0,258.0
+Adame_et_al_2015,La Encrucijada,Encrucijada 5,65.0,258.0
+Adame_et_al_2015,La Encrucijada,Encrucijada 6,65.0,258.0
+Adame_et_al_2020,Insulator Creek,Plot 1,59.0,201.0
+Adame_et_al_2020,Insulator Creek,Plot 2,59.0,201.0
+Adame_et_al_2020,Insulator Creek,Plot 3,59.0,201.0
+Adame_et_al_2020,Insulator Creek,Plot 4,59.0,201.0
+Adame_et_al_2020,Insulator Creek,Plot 5,59.0,201.0
+Adame_et_al_2021,Arco,Arco 10m,,
+Adame_et_al_2021,Arco,Arco 30m,,
+Adame_et_al_2021,Arco,Arco 50m,,
+Adame_et_al_2021,Arco,Arco 70m,,
+Adame_et_al_2021,Arco,Arco 90m,,
+Adame_et_al_2021,Chapala,Chapala 10m,76.0,216.0
+Adame_et_al_2021,Chapala,Chapala 30m,74.0,219.0
+Adame_et_al_2021,Chapala,Chapala 50m,74.0,219.0
+Adame_et_al_2021,Chapala,Chapala 70m,74.0,217.0
+Adame_et_al_2021,Chapala,Chapala 90m,74.0,217.0
+Adame_et_al_2021,Kenton,Kenton 10m,72.0,232.0
+Adame_et_al_2021,Kenton,Kenton 30m,74.0,231.0
+Adame_et_al_2021,Kenton,Kenton 50m,74.0,231.0
+Adame_et_al_2021,Kenton,Kenton 70m,74.0,231.0
+Adame_et_al_2021,Kenton,Kenton 90m,74.0,231.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Black pipe-1-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Black pipe-2-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Black pipe-3-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Black pipe-4-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Croc center-1-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Croc center-2-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Croc center-3-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Croc center-4-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Back channel-1-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Back channel-2-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Back channel-3-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Back channel-4-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Croc memorial-1-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Croc memorial-2-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Croc memorial-3-core-1,56.0,213.0
+Adams_and_Human_2016,St Lucia,Adams_and_Human_2016_St Lucia-Croc memorial-4-core-1,56.0,213.0
+Adotey_et_al_2024,Amanzule,AM_A_1,52.0,194.0
+Adotey_et_al_2024,Amanzule,AM_A_2,52.0,194.0
+Adotey_et_al_2024,Amanzule,AM_A_3,52.0,194.0
+Adotey_et_al_2024,Amanzule,AM_A_4,52.0,194.0
+Adotey_et_al_2024,Amanzule,AM_A_5,52.0,194.0
+Adotey_et_al_2024,Amanzule,AM_A_6,52.0,194.0
+Adotey_et_al_2024,Amanzule,AM_B_1,53.0,181.0
+Adotey_et_al_2024,Amanzule,AM_B_2,53.0,181.0
+Adotey_et_al_2024,Amanzule,AM_B_3,53.0,181.0
+Adotey_et_al_2024,Amanzule,AM_B_4,53.0,181.0
+Adotey_et_al_2024,Amanzule,AM_B_5,53.0,181.0
+Adotey_et_al_2024,Amanzule,AM_B_6,53.0,181.0
+Adotey_et_al_2024,Amanzule,AM_C_1,57.0,174.0
+Adotey_et_al_2024,Amanzule,AM_C_2,57.0,174.0
+Adotey_et_al_2024,Amanzule,AM_C_3,57.0,174.0
+Adotey_et_al_2024,Amanzule,AM_C_4,57.0,174.0
+Adotey_et_al_2024,Amanzule,AM_C_5,57.0,174.0
+Adotey_et_al_2024,Amanzule,AM_C_6,57.0,174.0
+Adotey_et_al_2024,Kakum,KA_A_1,,
+Adotey_et_al_2024,Kakum,KA_A_2,,
+Adotey_et_al_2024,Kakum,KA_A_3,,
+Adotey_et_al_2024,Kakum,KA_A_4,,
+Adotey_et_al_2024,Kakum,KA_A_5,,
+Adotey_et_al_2024,Kakum,KA_A_6,,
+Adotey_et_al_2024,Kakum,KA_B_1,,
+Adotey_et_al_2024,Kakum,KA_B_2,,
+Adotey_et_al_2024,Kakum,KA_B_3,,
+Adotey_et_al_2024,Kakum,KA_B_4,,
+Adotey_et_al_2024,Kakum,KA_B_5,,
+Adotey_et_al_2024,Kakum,KA_B_6,,
+Adotey_et_al_2024,Kakum,KA_C_1,,
+Adotey_et_al_2024,Kakum,KA_C_2,,
+Adotey_et_al_2024,Kakum,KA_C_3,,
+Adotey_et_al_2024,Kakum,KA_C_4,,
+Adotey_et_al_2024,Kakum,KA_C_5,,
+Adotey_et_al_2024,Kakum,KA_C_6,,
+AfSIS_Sentinel_Sites,Ihassunge-13-10,M1716,55.0,395.0
+AfSIS_Sentinel_Sites,Ihassunge-13-2,M1717,57.0,354.0
+AfSIS_Sentinel_Sites,Ihassunge-13-7,M1718,56.0,450.0
+AfSIS_Sentinel_Sites,Ihassunge-13-8,M1719,55.0,409.0
+AfSIS_Sentinel_Sites,Ihassunge-14-2,M1720,56.0,372.0
+AfSIS_Sentinel_Sites,Ihassunge-14-9,M1721,56.0,372.0
+AfSIS_Sentinel_Sites,Ihassunge-5-4,M1722,56.0,367.0
+AfSIS_Sentinel_Sites,Ihassunge-5-5,M1723,57.0,104.0
+AfSIS_Sentinel_Sites,Ihassunge-5-8,M1724,60.0,215.0
+AfSIS_Sentinel_Sites,Ihassunge-9-11,M1725,54.0,405.0
+AfSIS_Sentinel_Sites,Ihassunge-9-12,M1726,49.0,459.0
+AfSIS_Sentinel_Sites,Ihassunge-9-13,M1727,54.0,405.0
+AfSIS_Sentinel_Sites,Ihassunge-9-14,M1728,54.0,410.0
+AfSIS_Sentinel_Sites,Ihassunge-9-2,M1729,49.0,459.0
+AfSIS_Sentinel_Sites,Ihassunge-9-5,M1730,52.0,408.0
+AfSIS_Sentinel_Sites,Ihassunge-9-8,M1731,57.0,359.0
+AfSPDB,AO_1454_P213c/60,M1706,,
+AfSPDB,CD_SOTER_MA26,M1711,,
+AfSPDB,GW_6050_X/207,M1715,,
+Agawin_et_al_1996,Cape_Bolinao,Agawin_et_al_1996_1,,
+Agawin_et_al_1996,Cape_Bolinao,Agawin_et_al_1996_2,,
+Ajonina_et_al_2014,GNA14 Site 1,M0533,56.0,435.0
+Ajonina_et_al_2014,GNA14 Site 2,M0534,56.0,324.0
+Ajonina_et_al_2014,GNA14 Site 3,M0535,,
+Ajonina_et_al_2014,GNA14 Site 4,M0536,55.0,117.0
+Akther_et_al_2021,Sundarbans,S1,,
+Akther_et_al_2021,Sundarbans,S2,59.0,364.0
+Akther_et_al_2021,Sundarbans,S3,,
+Akther_et_al_2021,Sundarbans,S4,58.0,345.0
+Akther_et_al_2021,Sundarbans,S5,,
+Akther_et_al_2021,Sundarbans,S6,59.0,366.0
+Akther_et_al_2021,Sundarbans,S7,58.0,361.0
+Akther_et_al_2021,Sundarbans,S8,,
+Akther_et_al_2021,Sundarbans,S9,59.0,350.0
+Akther_et_al_2021,Sundarbans,S10,58.0,386.0
+Al-Rousan_et_al_2005,Gulf_of_Aqaba,Al-Rousan_et_al_2005_1,,
+Al-Rousan_et_al_2005,Gulf_of_Aqaba,Al-Rousan_et_al_2005_2,,
+Al-Rousan_et_al_2005,Gulf_of_Aqaba,Al-Rousan_et_al_2005_3,,
+Al-Rousan_et_al_2005,Gulf_of_Aqaba,Al-Rousan_et_al_2005_4,,
+Al-Rousan_et_al_2005,Gulf_of_Aqaba,Al-Rousan_et_al_2005_5,,
+Al-Rousan_et_al_2005,Gulf_of_Aqaba,Al-Rousan_et_al_2005_6,,
+Al-Rousan_et_al_2005,Gulf_of_Aqaba,Al-Rousan_et_al_2005_7,,
+Al-Rousan_et_al_2005,Gulf_of_Aqaba,Al-Rousan_et_al_2005_8,,
+Al-Rousan_et_al_2005,Gulf_of_Aqaba,Al-Rousan_et_al_2005_9,,
+Allen_et_al_2007,DEA07 Brisbane River,M0236,,
+Allen_et_al_2022,Naticoke River Marsh 1,NRM_1A,52.0,216.0
+Allen_et_al_2022,Naticoke River Marsh 1,NRM_1B,52.0,236.0
+Allen_et_al_2022,Naticoke River Marsh 1,NRM_1C,50.0,214.0
+Allen_et_al_2022,Naticoke River Marsh 2,NRM_2A,51.0,157.0
+Allen_et_al_2022,Naticoke River Marsh 2,NRM_2B,49.0,146.0
+Allen_et_al_2022,Naticoke River Marsh 2,NRM_2C,49.0,154.0
+Allen_et_al_2022,Naticoke River Marsh 3,NRM_3A,47.0,82.0
+Allen_et_al_2022,Naticoke River Marsh 3,NRM_3B,46.0,81.0
+Allen_et_al_2022,Naticoke River Marsh 3,NRM_3C,46.0,99.0
+Allen_et_al_2022,Naticoke River Marsh 4,NRM_4A,45.0,86.0
+Allen_et_al_2022,Naticoke River Marsh 4,NRM_4B,45.0,86.0
+Allen_et_al_2022,Naticoke River Marsh 4,NRM_4C,45.0,97.0
+Allen_et_al_2022,Naticoke River Marsh 5,NRM_5A,,
+Allen_et_al_2022,Naticoke River Marsh 5,NRM_5B,44.0,112.0
+Allen_et_al_2022,Naticoke River Marsh 5,NRM_5C,,
+Along_et_al_2000_MEPS,DMA00MEPS M6,M0273,58.0,361.0
+Along_et_al_2000_MEPS,DMA00MEPS M8,M0274,56.0,352.0
+Along_et_al_2000_MEPS,DMA00MEPS M35,M0275,56.0,355.0
+Alongi_1996,DMA96 Low,M0022,57.0,293.0
+Alongi_1996,DMA96 Med,M0023,57.0,293.0
+Alongi_1996,DMA96 High,M0024,55.0,262.0
+Alongi_1996,DMA96 Creek Bank,M0025,57.0,293.0
+Alongi_et_al_1999,DMA99 HM1,M0016,55.0,252.0
+Alongi_et_al_1999,DMA99 HM2,M0017,57.0,249.0
+Alongi_et_al_2000,DMA00 PH1,M0026,69.0,272.0
+Alongi_et_al_2000,DMA00 PH2,M0027,70.0,270.0
+Alongi_et_al_2000,DMA00 D1,M0028,,
+Alongi_et_al_2000,DMA00 D2,M0029,,
+Alongi_et_al_2000,DMA00 MB1,M0030,75.0,279.0
+Alongi_et_al_2000,DMA00 BR1,M0031,70.0,286.0
+Alongi_et_al_2001,DMA01 S1,M0732,,
+Alongi_et_al_2001,DMA01 S2,M0733,,
+Alongi_et_al_2001,DMA01 S3,M0734,53.0,243.0
+Alongi_et_al_2001,DMA01 S4,M0735,53.0,243.0
+Alongi_et_al_2004,DMA04 M2/5,M0270,49.0,432.0
+Alongi_et_al_2004,DMA04 M15,M0271,,
+Alongi_et_al_2004,DMA04 MVR,M0272,49.0,377.0
+Alongi_et_al_2005,DMA05 JJ1,M0084,,
+Alongi_et_al_2005,DMA05 JJ2,M0085,,
+Alongi_et_al_2005,DMA05 JJ3,M0086,,
+Alongi_et_al_2008,DMA08 HBA,M0627,50.0,408.0
+Alongi_et_al_2008,DMA08 HBR,M0628,53.0,416.0
+Alongi_et_al_2008,DMA08 HBS,M0629,,
+Alongi_et_al_2008,DMA08 AWM,M0630,53.0,342.0
+Alongi_et_al_2008,S_Sulawesi,Alongi_et_al_2008_1,,
+Alongi_et_al_2008,S_Sulawesi,Alongi_et_al_2008_2,,
+Alongi_et_al_2008,S_Sulawesi,Alongi_et_al_2008_3,,
+Amon_and_Herndl_1991,Ischia_Italy,Amon_and_Herndl_1991_1,,
+Amon_and_Herndl_1991,Ischia_Italy,Amon_and_Herndl_1991_2,,
+Amon_and_Herndl_1991,Ischia_Italy,Amon_and_Herndl_1991_3,,
+Amon_and_Herndl_1991,Ischia_Italy,Amon_and_Herndl_1991_4,,
+Andreetta_et_al_2014,AA14 AV1,M0180,54.0,183.0
+Andreetta_et_al_2014,AA14 AV2,M0181,55.0,223.0
+Andreetta_et_al_2014,AA14 AV3,M0182,56.0,213.0
+Andreetta_et_al_2014,AA14 CER,M0183,,
+Andreetta_et_al_2014,AA14 RHI,M0184,,
+Andreetta_et_al_2016,AA16 Cacheu,M0636,,
+Andreetta_et_al_2016,AA16 Oio,M0637,,
+Anisfeld_et_al_1999,ANF99_BF1_rest,ANF99_BF1_rest,,
+Anisfeld_et_al_1999,ANF99_BF2_rest,ANF99_BF2_rest,,
+Anisfeld_et_al_1999,ANF99_ET1_ref,ANF99_ET1_ref,55.0,143.0
+Anisfeld_et_al_1999,ANF99_ET2_ref,ANF99_ET2_ref,55.0,143.0
+Anisfeld_et_al_1999,ANF99_HD1_ref,ANF99_HD1_ref,,
+Anisfeld_et_al_1999,ANF99_HD2_ref,ANF99_HD2_ref,,
+Anisfeld_et_al_1999,ANF99_HD3_ref,ANF99_HD3_ref,,
+Anisfeld_et_al_1999,ANF99_LT1_restric,ANF99_LT1_restric,53.0,182.0
+Anisfeld_et_al_1999,ANF99_LT2_restric,ANF99_LT2_restric,53.0,182.0
+Anisfeld_et_al_1999,ANF99_SB1_ref,ANF99_SB1_ref,,
+Anisfeld_et_al_1999,ANF99_SB2_restric,ANF99_SB2_restric,,
+Anisfeld_et_al_1999,ANF99_SB3_restric,ANF99_SB3_restric,,
+Anisfeld_et_al_1999,ANF99_SC1_restric,ANF99_SC1_restric,,
+Anisfeld_et_al_1999,ANF99_SC2_restric,ANF99_SC2_restric,,
+Apostolaki_unpublished,Sounion,Apostolaki_unpublished_1,,
+Apostolaki_unpublished,Sounion,Apostolaki_unpublished_2,,
+Apostolaki_unpublished,Sounion,Apostolaki_unpublished_3,,
+Apostolaki_unpublished,Sounion,Apostolaki_unpublished_4,,
+Apostolaki_unpublished,Sounion,Apostolaki_unpublished_5,,
+Apostolaki_unpublished,Sounion,Apostolaki_unpublished_6,,
+Apostolaki_unpublished,Sounion,Apostolaki_unpublished_7,,
+Apostolaki_unpublished,Psaromoura_Crete,Apostolaki_unpublished_8,76.0,261.0
+Arias-Ortiz_et_al_2021,US-MyB,Typha M1,68.0,348.0
+Arias-Ortiz_et_al_2021,US-MyB,Phragmites,68.0,348.0
+Arias-Ortiz_et_al_2021,US-MyB,Typha M2,68.0,345.0
+Arias-Ortiz_et_al_2021,US-Tw1,Typha W1,61.0,377.0
+Arias-Ortiz_et_al_2021,US-Tw1,Typha W2,61.0,377.0
+Arias-Ortiz_et_al_2021,US-Tw1,Typha W3,61.0,377.0
+Arriola_and_Cable_2017,snipe_creek_low_marsh,snipe_creek_M,,
+Arriola_and_Cable_2017,snipe_creek_low_marsh,snipe_creek_MC,55.0,50.0
+Arriola_and_Cable_2017,snipe_creek_hammock,snipe_creek_HE,53.0,50.0
+Arriola_and_Cable_2017,snipe_creek_hammock,snipe_creek_HI,53.0,50.0
+Arriola_and_Cable_2017,snipe_creek_high_marsh,snipe_creek_S,52.0,44.0
+Arriola_and_Cable_2017,snipe_creek_high_marsh,snipe_creek_F,52.0,41.0
+Ashton_and_Macintosh_2002,ECA02 Plot 1,M0697,48.0,359.0
+Ashton_and_Macintosh_2002,ECA02 Plot 2,M0698,48.0,359.0
+Ashton_and_Macintosh_2002,ECA02 Plot 3,M0699,48.0,359.0
+Ashton_and_Macintosh_2002,ECA02 Plot 4,M0700,48.0,359.0
+Ashton_and_Macintosh_2002,ECA02 Plot 5,M0701,48.0,359.0
+Ashton_and_Macintosh_2002,ECA02 Plot 6,M0702,,
+Ashton_and_Macintosh_2002,ECA02 Plot 7,M0703,,
+Ashton_and_Macintosh_2002,ECA02 Plot 8,M0704,,
+Ashton_and_Macintosh_2002,ECA02 Plot 9,M0705,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 58,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 59,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 60,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 61,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 62,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 63,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 64,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 65,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 66,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 67,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 68,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 69,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 70,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 71,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 72,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 73,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 74,,
+Azevedo_2015_unpublished,Patos Lagoon,MC 75,,
+Banerjee_et_al_2012,KB12 Stn. 1,M0185,,
+Banerjee_et_al_2012,KB12 Stn. 2,M0186,,
+Banerjee_et_al_2012,KB12 Stn. 3,M0187,,
+Banerjee_et_al_2012,KB12 Stn. 4,M0188,64.0,278.0
+Banerjee_et_al_2012,KB12 Stn. 5,M0189,,
+Banerjee_et_al_2012,KB12 Stn. 6,M0190,,
+Banerjee_et_al_2012,KB12 Stn. 7,M0191,66.0,285.0
+Banerjee_et_al_2012,KB12 Stn. 8,M0192,,
+Banerjee_et_al_2012,KB12 Stn. 9,M0193,62.0,380.0
+Banerjee_et_al_2012,KB12 Stn. 10,M0194,,
+Banerjee_et_al_2012,KB12 Stn. 11,M0195,65.0,355.0
+Banerjee_et_al_2012,KB12 Stn. 12,M0196,61.0,366.0
+Banerjee_et_al_2012,KB12 Stn. 13,M0197,,
+Banerjee_et_al_2012,KB12 Stn. 14,M0198,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_1,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_10,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_11,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_12,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_2,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_3,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_4,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_5,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_6,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_7,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_8,,
+Barron_et_al_2004,Ebro_Delta,Barron_et_al_2004_9,,
+Baustian_et_al_2021,Barataria basin,253,54.0,518.0
+Baustian_et_al_2021,Terrebonne basin,309,55.0,401.0
+Baustian_et_al_2021,Terrebonne basin,399,55.0,421.0
+Baustian_et_al_2021,Terrebonne basin,2825,54.0,479.0
+Baustian_et_al_2021,Barataria basin,3565,54.0,545.0
+Baustian_et_al_2021,Barataria basin,3617,55.0,518.0
+Baustian_et_al_2021,Barataria basin,211,58.0,549.0
+Baustian_et_al_2021,Barataria basin,273,58.0,531.0
+Baustian_et_al_2021,Terrebonne basin,327,57.0,434.0
+Baustian_et_al_2021,Terrebonne basin,331,54.0,634.0
+Baustian_et_al_2021,Terrebonne basin,367,55.0,676.0
+Baustian_et_al_2021,Barataria basin,3166,54.0,486.0
+Baustian_et_al_2021,Barataria basin,BA-01-04,58.0,582.0
+Baustian_et_al_2021,Barataria basin,225,,
+Baustian_et_al_2021,Terrebonne basin,305,,
+Baustian_et_al_2021,Terrebonne basin,398,56.0,480.0
+Baustian_et_al_2021,Terrebonne basin,4045,53.0,453.0
+Baustian_et_al_2021,Barataria basin,4245,,
+Baustian_et_al_2021,Barataria basin,175,,
+Baustian_et_al_2021,Barataria basin,224,,
+Baustian_et_al_2021,Barataria basin,237,,
+Baustian_et_al_2021,Terrebonne basin,337,,
+Baustian_et_al_2021,Terrebonne basin,377,,
+Baustian_et_al_2021,Terrebonne basin,4455,55.0,465.0
+Beasy_and_Ellison_2013,Rubicon Estuary,KMB Tasmania Site 1.1,62.0,112.0
+Beasy_and_Ellison_2013,Rubicon Estuary,KMB Tasmania Site 1.2,62.0,112.0
+Beasy_and_Ellison_2013,Rubicon Estuary,KMB Tasmania Site 2,58.0,123.0
+Beasy_and_Ellison_2013,Rubicon Estuary,KMB Tasmania Site 3,57.0,155.0
+Beers_et_al_2023,Anchor_River,AR-1,51.0,153.0
+Beers_et_al_2023,Anchor_River,AR-2,51.0,153.0
+Beers_et_al_2023,Anchor_River,AR-3,51.0,153.0
+Beers_et_al_2023,Anchor_River,AR-4,51.0,153.0
+Beers_et_al_2023,Anchor_River,AR-5,56.0,155.0
+Beers_et_al_2023,Anchor_River,AR-6,56.0,155.0
+Beers_et_al_2023,Anchor_River,AR-7,56.0,155.0
+Beers_et_al_2023,Beluga_Marsh,BM-1,,
+Beers_et_al_2023,Beluga_Marsh,BM-2,,
+Beers_et_al_2023,Beluga_Marsh,BM-3,,
+Beers_et_al_2023,Beluga_Marsh,BM-4,,
+Beers_et_al_2023,Beluga_Marsh,BM-5,,
+Beers_et_al_2023,Beluga_Marsh,BM-6,,
+Beers_et_al_2023,Beluga_Marsh,BM-7,,
+Beers_et_al_2023,Beluga_Marsh,BM-8,,
+Beers_et_al_2023,Carrie_Bow_Cay,CBC-1,,
+Beers_et_al_2023,China_Camp,CC-1,,
+Beers_et_al_2023,China_Poot,CP-1,49.0,84.0
+Beers_et_al_2023,China_Poot,CP-2,56.0,118.0
+Beers_et_al_2023,China_Poot,CP-3,51.0,72.0
+Beers_et_al_2023,China_Poot,CP-4,51.0,72.0
+Beers_et_al_2023,China_Poot,CP-5,53.0,94.0
+Beers_et_al_2023,China_Poot,CP-6,52.0,107.0
+Beers_et_al_2023,China_Poot,CP-7,52.0,107.0
+Beers_et_al_2023,China_Poot,CP-8,,
+Beers_et_al_2023,China_Poot,CP-9,52.0,107.0
+Beers_et_al_2023,Coon_Island,CI-1,,
+Beers_et_al_2023,Coon_Island,CI-2,64.0,394.0
+Beers_et_al_2023,Coon_Island,CI-3,,
+Beers_et_al_2023,Coon_Island,CI-4,64.0,357.0
+Beers_et_al_2023,Coon_Island,CI-5,64.0,357.0
+Beers_et_al_2023,Coon_Island,CI-6,64.0,357.0
+Beers_et_al_2023,GCREW,GC-1,,
+Beers_et_al_2023,Indian_River_Lagoon,IRL-1,,
+Beers_et_al_2023,Indian_River_Lagoon,IRL-2,,
+Beers_et_al_2023,Indian_River_Lagoon,IRL-3,,
+Beers_et_al_2023,Indian_River_Lagoon,IRL-4,,
+Beers_et_al_2023,Indian_River_Lagoon,IRL-5,,
+Beers_et_al_2023,Indian_River_Lagoon,IRL-6,,
+Beers_et_al_2023,Indian_River_Lagoon,IRL-S-1,,
+Beers_et_al_2023,Indian_River_Lagoon,IRL-S-2,,
+Beers_et_al_2023,Indian_River_Lagoon,IRL-S-3,,
+Beers_et_al_2023,Isla Cristobal,CR-F-1,,
+Beers_et_al_2023,Isla Cristobal,CR-F-2,,
+Beers_et_al_2023,Isla Cristobal,CR-F-3,,
+Beers_et_al_2023,Isla Cristobal,CR-D-4,54.0,366.0
+Beers_et_al_2023,Isla Cristobal,CR-D-5,54.0,366.0
+Beers_et_al_2023,Isla Cristobal,CR-D-6,,
+Beers_et_al_2023,Isla_Colon,STRI-1,,
+Beers_et_al_2023,Isla_Colon,STRI-2,,
+Beers_et_al_2023,Isla_Colon,STRI-3,,
+Beers_et_al_2023,Isla_Popa,PO-F-1,,
+Beers_et_al_2023,Isla_Popa,PO-F-2,,
+Beers_et_al_2023,Isla_Popa,PO-F-3,,
+Beers_et_al_2023,Isla_Popa,PO-D-4,,
+Beers_et_al_2023,Isla_Popa,PO-D-5,,
+Beers_et_al_2023,Isla_Popa,PO-D-6,,
+Beers_et_al_2023,Isla_Popa,PO-D-7,,
+Beers_et_al_2023,Isla_Popa,PO-S-1,,
+Beers_et_al_2023,Isla_Popa,PO-S-2,,
+Beers_et_al_2023,Isla_Popa,PO-S-3,,
+Beers_et_al_2023,Isla_Solarte,SOL-F-1,,
+Beers_et_al_2023,Isla_Solarte,SOL-F-2,,
+Beers_et_al_2023,Isla_Solarte,SOL-F-3,,
+Beers_et_al_2023,Isla_Solarte,SOL-D-4,53.0,449.0
+Beers_et_al_2023,Isla_Solarte,SOL-D-5,,
+Beers_et_al_2023,Isla_Solarte,SOL-D-6,53.0,449.0
+Beers_et_al_2023,Pt_Molate,PM-1,,
+Beers_et_al_2023,Pt_Molate,PM-2,65.0,210.0
+Beers_et_al_2023,Pt_Molate,PM-3,65.0,210.0
+Beers_et_al_2023,Rush_Ranch,RR-1,66.0,287.0
+Beers_et_al_2023,Rush_Ranch,RR-2,66.0,287.0
+Beers_et_al_2023,Rush_Ranch,RR-3,66.0,284.0
+Beers_et_al_2023,Rush_Ranch,RR-4,66.0,284.0
+Beers_et_al_2023,Rush_Ranch,RR-5,66.0,284.0
+Beers_et_al_2023,Rush_Ranch,RR-6,66.0,284.0
+Beers_et_al_2023,Twin_Cays,TC-FA-1,,
+Beers_et_al_2023,Twin_Cays,TC-FB-2,,
+Beers_et_al_2023,Twin_Cays,TC-FC-3,,
+Beers_et_al_2023,Twin_Cays,TC-DA-4,,
+Beers_et_al_2023,Twin_Cays,TC-DB-5,,
+Beers_et_al_2023,Twin_Cays,TC-DC-6,,
+Beers_et_al_2023,Twin_Cays,TC-DD-7,,
+Beers_et_al_2023,Twin_Cays,TC-1,,
+Beers_et_al_2023,Twin_Cays,TC-2,,
+Beers_et_al_2023,Twin_Cays,TC-3,,
+Beers_et_al_2023,Twin_Cays,TC-4,,
+Beers_et_al_2023,Twin_Cays,TC-5,,
+Beers_et_al_2023,Wachapreague,VA-1,,
+Beers_et_al_2023,Wachapreague,VA-2,,
+Beers_et_al_2023,Wachapreague,VA-3,,
+Beers_et_al_2023,Wachapreague,VA-4,,
+Beers_et_al_2023,Wachapreague,VA-5,,
+Beers_et_al_2023,Wachapreague,VA-6,,
+Bekker_2015,Knysna,Knysna-Bassia diffusa-Intertidal-surface sample-1,,
+Bekker_2015,Knysna,Knysna-Bassia diffusa-Intertidal-surface sample-2,,
+Bekker_2015,Knysna,Knysna-Bassia diffusa-Intertidal-surface sample-3,,
+Bekker_2015,Knysna,Knysna-Bassia diffusa-Intertidal-surface sample-4,,
+Bekker_2015,Knysna,Knysna-Disphyma crassifolium-Supratidal-surface sample-1,,
+Bekker_2015,Knysna,Knysna-Disphyma crassifolium-Supratidal-surface sample-2,,
+Bekker_2015,Knysna,Knysna-Disphyma crassifolium-Supratidal-surface sample-3,,
+Bekker_2015,Knysna,Knysna-Disphyma crassifolium-Supratidal-surface sample-4,,
+Bekker_2015,Knysna,Knysna-Disphyma crassifolium-Supratidal-surface sample-5,,
+Bekker_2015,Knysna,Knysna-Salicornia tegetaria-Intertidal-surface sample-1,,
+Bekker_2015,Knysna,Knysna-Salicornia tegetaria-Intertidal-surface sample-2,,
+Bekker_2015,Knysna,Knysna-Salicornia tegetaria-Intertidal-surface sample-3,,
+Bekker_2015,Knysna,Knysna-Spartina maritima-Intertidal-surface sample-1,,
+Bekker_2015,Knysna,Knysna-Spartina maritima-Intertidal-surface sample-2,,
+Bekker_2015,Knysna,Knysna-Spartina maritima-Intertidal-surface sample-3,,
+Bekker_2015,Knysna,Knysna-Spartina maritima-Intertidal-surface sample-4,,
+Bekker_2015,Knysna,Knysna-Tri_bul-Intertidal-surface sample-1,,
+Bekker_2015,Knysna,Knysna-Tri_bul-Intertidal-surface sample-2,,
+Bekker_2015,Knysna,Knysna-Tri_bul-Intertidal-surface sample-3,,
+Bekker_2015,Knysna,Knysna-Tri_bul-Intertidal-surface sample-4,,
+Bekker_2015,Knysna,Knysna-Spartina maritima-Intertidal-surface sample-5,,
+Bekker_2015,Knysna,Knysna-Zostera capensis-Submerged-surface sample-1,,
+Bekker_2015,Knysna,Knysna-Zostera capensis-Submerged-surface sample-2,,
+Bekker_2015,Knysna,Knysna-Zostera capensis-Submerged-surface sample-3,,
+Bekker_2015,Knysna,Knysna-Zostera capensis-Submerged-surface sample-4,,
+Belshe_et_al_2019,EP,EP05,,
+Belshe_et_al_2019,SM,SM05,,
+Belshe_et_al_2019,SM,SM10,,
+Belshe_et_al_2019,SM,SM15,,
+Belshe_et_al_2019,SM,SM25,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 1-surface sample 1,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 1-surface sample 2,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 1-surface sample 3,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 1-surface sample 4,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 2-surface sample 1,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 2-surface sample 2,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 2-surface sample 3,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 2-surface sample 4,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 1 Zone b-surface sample 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 1 Zone b-surface sample 2,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 1 Zone b-surface sample 3,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 2 Zone b-surface sample 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 2 Zone b-surface sample 2,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 2 Zone b-surface sample 3,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 1 Zone b-surface sample 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 1 Zone b-surface sample 2,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 1 Zone b-surface sample 3,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 2 Zone b-surface sample 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 2 Zone b-surface sample 2,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 2 Zone b-surface sample 3,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 1 Zone c-surface sample 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 1 Zone c-surface sample 2,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 1 Zone c-surface sample 3,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 2 Zone c-surface sample 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 2 Zone c-surface sample 2,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 2 Zone c-surface sample 3,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 1 Zone c-surface sample 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 1 Zone c-surface sample 2,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 1 Zone c-surface sample 3,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 2 Zone c-surface sample 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 2 Zone c-surface sample 2,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 2 Zone c-surface sample 3,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 1 Zone b-surface sample 4,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 1 Zone b-surface sample 5,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 1 Zone b-surface sample 6,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 2 Zone b-surface sample 4,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 2 Zone b-surface sample 5,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Summer-Transect 2 Zone b-surface sample 6,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 1 Zone b-surface sample 4,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 1 Zone b-surface sample 5,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 1 Zone b-surface sample 6,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 2 Zone b-surface sample 4,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 2 Zone b-surface sample 5,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Salicornia decumbens-Winter-Transect 2 Zone b-surface sample 6,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 1 Zone c-surface sample 4,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 1 Zone c-surface sample 5,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 1 Zone c-surface sample 6,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 2 Zone c-surface sample 4,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 2 Zone c-surface sample 5,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Summer-Transect 2 Zone c-surface sample 6,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 1 Zone c-surface sample 4,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 1 Zone c-surface sample 5,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 1 Zone c-surface sample 6,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 2 Zone c-surface sample 4,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 2 Zone c-surface sample 5,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Trig_sp-Winter-Transect 2 Zone c-surface sample 6,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Juncus kraussii-Summer-Transect 2-core 1,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Juncus kraussii-Summer-Transect 2-core 2,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Juncus kraussii-Summer-Transect 2-core 3,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Juncus kraussii-Winter-Transect 2-core 1,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Juncus kraussii-Winter-Transect 2-core 2,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Juncus kraussii-Winter-Transect 2-core 3,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Summer-Transect 1-core 1,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Summer-Transect 1-core 2,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Summer-Transect 1-core 3,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Summer-Transect 3-core 1,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Summer-Transect 3-core 2,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Summer-Transect 3-core 3,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Winter-Transect 1-core 1,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Winter-Transect 1-core 2,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Winter-Transect 1-core 3,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Winter-Transect 3-core 1,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Winter-Transect 3-core 2,,
+Bezuidenhout_et_al_2011,Mngazi,Mngazi-Stenotaphrum secundatum-Winter-Transect 3-core 3,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 1-core 1,,
+Bezuidenhout_et_al_2011,Seekoei,Seekoei-Sporobolus virginicus-Winter-Transect 2-core 1,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Zostera capensis-Summer-Transect 1 Zone a-core 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Zostera capensis-Summer-Transect 2 Zone a-core 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Zostera capensis-Winter-Transect 1 Zone a-core 1,58.0,188.0
+Bezuidenhout_et_al_2011,Kromme,Kromme-Zostera capensis-Winter-Transect 2 Zone a-core 1,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Zostera capensis-Summer-Transect 1 Zone a-core 2,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Zostera capensis-Summer-Transect 2 Zone a-core 2,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Zostera capensis-Winter-Transect 1 Zone a-core 2,,
+Bezuidenhout_et_al_2011,Kromme,Kromme-Zostera capensis-Winter-Transect 2 Zone a-core 2,,
+Bhomia_et_al_2016_Honduras,RKB16 Chismuyo,M0490,67.0,366.0
+Bhomia_et_al_2016_Honduras,RKB16 Isla de Pajaros,M0491,,
+Bhomia_et_al_2016_Honduras,RKB16 San Bernardo,M0492,65.0,370.0
+Bhomia_et_al_2016_Honduras,RKB16 San Lorenzo,M0493,68.0,397.0
+Bhomia_et_al_2016_Honduras,RKB16 El Canalito,M0494,,
+Bhomia_et_al_2016_Honduras,RKB16 El Marion,M0495,59.0,423.0
+Bhomia_et_al_2016_Honduras,RKB16 La Diamante,M0496,59.0,401.0
+Bhomia_et_al_2016_Honduras,RKB16 Laguna Quemada,M0497,,
+Bhomia_et_al_2016_Honduras,RKB16 Manglon,M0498,59.0,396.0
+Bhomia_et_al_2016_Honduras,RKB16 Milton Bight,M0499,,
+Bhomia_et_al_2016_Honduras,RKB16 Politily,M0500,61.0,421.0
+Bhomia_et_al_2016_Honduras,RKB16 West End,M0501,,
+Bhomia_et_al_2016_Honduras,RKB16 The Bight,M0502,59.0,393.0
+Bhomia_et_al_2016_Honduras,RKB16 Big Bight,M0503,,
+Bhomia_et_al_2016_Honduras,RKB16 Iron Bound,M0504,,
+Bhomia_et_al_2016_Honduras,RKB16 Western Path,M0505,58.0,385.0
+Bhomia_et_al_2016_Honduras,RKB16 Oyster Bed,M0506,,
+Bhomia_et_al_2016_Honduras,RKB16 Turtle Harbor,M0507,,
+Bhomia_et_al_2016_India,RKBEA16 P1,M0436,,
+Bhomia_et_al_2016_India,RKBEA16 S1,M0437,,
+Bhomia_et_al_2016_India,RKBEA16 S2,M0438,66.0,307.0
+Bhomia_et_al_2016_India,RKBEA16 S3,M0439,67.0,298.0
+Bhomia_et_al_2016_India,RKBEA16 D1,M0440,67.0,295.0
+Bhomia_et_al_2016_India,RKBEA16 D2,M0441,67.0,288.0
+Bianchi_et_al_2012,TSB12 HI Mangrove 1,M0199,69.0,80.0
+Bianchi_et_al_2012,TSB12 HI Mangrove 2,M0200,69.0,80.0
+Bianchi_et_al_2012,TSB12 MI Mangrove 1,M0201,,
+Bianchi_et_al_2012,TSB12 MI Mangrove 2,M0202,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ1,M1025,58.0,273.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ2,M1026,58.0,271.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ3,M1027,57.0,266.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ4,M1028,58.0,266.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ5,M1029,57.0,268.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ6,M1030,59.0,250.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ7,M1031,58.0,252.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ8,M1032,58.0,269.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ9,M1033,58.0,265.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ10,M1034,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ11,M1035,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ12,M1036,59.0,274.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ13,M1037,61.0,281.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ14,M1038,61.0,278.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ15,M1039,60.0,273.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ16,M1040,61.0,275.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ17,M1041,60.0,270.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ18,M1042,61.0,275.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ19,M1043,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ20,M1044,60.0,259.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ21,M1045,59.0,261.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ22,M1046,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ23,M1047,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ24,M1048,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ25,M1049,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ26,M1050,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ27,M1051,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ28,M1052,64.0,306.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ29,M1053,60.0,315.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ30,M1054,64.0,311.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ31,M1055,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ32,M1056,61.0,319.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ33,M1057,62.0,313.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ34,M1058,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ35,M1059,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ36,M1060,62.0,327.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ37,M1061,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ38,M1062,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ39,M1063,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ40,M1064,62.0,310.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ41,M1065,61.0,323.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ42,M1066,62.0,327.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ43,M1067,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ44,M1068,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ45,M1069,60.0,266.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ46,M1070,60.0,325.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ47,M1071,61.0,321.0
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ48,M1072,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ49,M1073,,
+Blue_Ventures_Unpublished,BV_Unpubl_MHJ50,M1074,,
+Borg_et_al_2010,Ramla_Bay,Borg_et_al_2010_1,,
+Borg_et_al_2010,Mellieha_Bay,Borg_et_al_2010_10,,
+Borg_et_al_2010,Mellieha_Bay,Borg_et_al_2010_11,,
+Borg_et_al_2010,Mellieha_Bay,Borg_et_al_2010_12,,
+Borg_et_al_2010,White_Rocks,Borg_et_al_2010_13,,
+Borg_et_al_2010,White_Rocks,Borg_et_al_2010_14,,
+Borg_et_al_2010,White_Rocks,Borg_et_al_2010_15,,
+Borg_et_al_2010,White_Rocks,Borg_et_al_2010_16,,
+Borg_et_al_2010,White_Rocks,Borg_et_al_2010_17,,
+Borg_et_al_2010,White_Rocks,Borg_et_al_2010_18,,
+Borg_et_al_2010,Thomas_Bay,Borg_et_al_2010_19,,
+Borg_et_al_2010,Ramla_Bay,Borg_et_al_2010_2,,
+Borg_et_al_2010,Thomas_Bay,Borg_et_al_2010_20,,
+Borg_et_al_2010,Thomas_Bay,Borg_et_al_2010_21,,
+Borg_et_al_2010,Thomas_Bay,Borg_et_al_2010_22,,
+Borg_et_al_2010,Thomas_Bay,Borg_et_al_2010_23,,
+Borg_et_al_2010,Thomas_Bay,Borg_et_al_2010_24,,
+Borg_et_al_2010,Ramla_Bay,Borg_et_al_2010_3,,
+Borg_et_al_2010,Ramla_Bay,Borg_et_al_2010_4,,
+Borg_et_al_2010,Ramla_Bay,Borg_et_al_2010_5,,
+Borg_et_al_2010,Ramla_Bay,Borg_et_al_2010_6,,
+Borg_et_al_2010,Mellieha_Bay,Borg_et_al_2010_7,,
+Borg_et_al_2010,Mellieha_Bay,Borg_et_al_2010_8,,
+Borg_et_al_2010,Mellieha_Bay,Borg_et_al_2010_9,,
+Boschker_et_al_2000,Europe_1,Boschker_et_al_2000_1,63.0,134.0
+Boschker_et_al_2000,Europe_2,Boschker_et_al_2000_10,57.0,180.0
+Boschker_et_al_2000,Europe_2,Boschker_et_al_2000_11,57.0,180.0
+Boschker_et_al_2000,Europe_2,Boschker_et_al_2000_12,57.0,180.0
+Boschker_et_al_2000,Europe_1,Boschker_et_al_2000_2,63.0,134.0
+Boschker_et_al_2000,Europe_3,Boschker_et_al_2000_3,68.0,271.0
+Boschker_et_al_2000,Europe_2,Boschker_et_al_2000_4,57.0,180.0
+Boschker_et_al_2000,Europe_2,Boschker_et_al_2000_5,57.0,180.0
+Boschker_et_al_2000,Europe_2,Boschker_et_al_2000_6,57.0,180.0
+Boschker_et_al_2000,Europe_1,Boschker_et_al_2000_7,63.0,134.0
+Boschker_et_al_2000,Europe_1,Boschker_et_al_2000_8,63.0,134.0
+Boschker_et_al_2000,Europe_3,Boschker_et_al_2000_9,68.0,271.0
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS1_R1,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS1_R2,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS1_R3,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS1_R4,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS1_R5,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS2_R1,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS2_R2,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS2_R3,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS2_R4,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS2_R5,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS3_R1,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS3_R2,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS3_R3,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS3_R4,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_LWR_SS3_R5,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS1_R1,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS1_R2,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS1_R3,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS1_R4,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS1_R5,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS2_R1,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS2_R2,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS2_R3,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS2_R4,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS2_R5,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS3_R1,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS3_R2,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS3_R3,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS3_R4,,
+Bossert_et_al_2025_Berg_Breede,Berg,Berg_UPR_SS3_R5,,
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS1_R1,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS1_R2,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS1_R3,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS1_R4,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS1_R5,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS2_R1,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS2_R2,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS2_R3,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS2_R4,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS2_R5,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS3_R1,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS3_R2,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS3_R3,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS3_R4,65.0,220.0
+Bossert_et_al_2025_Berg_Breede,Breede,Breede_UPR_SS3_R5,65.0,220.0
+Bossert_et_al_2025_Langebaan,Langebaan,S1_R1_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S1_R2_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S1_R3_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S1_R4_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S1_R5_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R1_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R2_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R3_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R4_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R5_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S3_R1_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S3_R2_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S3_R3_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S3_R4_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S3_R5_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R1_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R2_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R3_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R4_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R5_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R6_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R7_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R8_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R9_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R10_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R11_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R12_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R13_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R14_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S4_R15_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R1_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R2_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R3_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R4_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R5_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R6_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R7_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R8_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R9_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R10_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R11_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R12_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R13_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R14_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R15_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R16_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R17_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R18_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R19_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R20_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R21_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R22_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R23_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R24_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R25_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R26_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R27_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R28_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R29_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R30_2023,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R1_2024,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R2_2024,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R3_2024,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R4_2024,,
+Bossert_et_al_2025_Langebaan,Langebaan,S2_R5_2024,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R1_2024,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R2_2024,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R3_2024,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R4_2024,,
+Bossert_et_al_2025_Langebaan,Langebaan,S5_R5_2024,,
+Bost_et_al_2024,Tributary,Oyster,,
+Bost_et_al_2024,Tributary,Tusk,,
+Bost_et_al_2024,Tributary,Sleepy,51.0,274.0
+Bost_et_al_2024,Tributary,Ward,,
+Bost_et_al_2024,Tributary,Ware,53.0,290.0
+Bost_et_al_2024,Tributary,Gales,52.0,301.0
+Bost_et_al_2024,Coastal Prism,Futch,,
+Bost_et_al_2024,Coastal Prism,Pages,53.0,196.0
+Bost_et_al_2024,Coastal Prism,Howe,,
+Bost_et_al_2024,Coastal Prism,Bradley,54.0,222.0
+Bost_et_al_2024,Coastal Prism,Hewletts,52.0,217.0
+Bost_et_al_2024,Coastal Prism,Whiskey,51.0,248.0
+Bouillon_et_al_2003,SB03 Coringa 1,M0117,,
+Bouillon_et_al_2003,SB03 Coringa 2,M0118,,
+Bouillon_et_al_2003,SB03 Coringa 3,M0119,,
+Bouillon_et_al_2003,SB03 Coringa 4,M0120,,
+Bouillon_et_al_2003,SB03 Coringa 5,M0121,,
+Bouillon_et_al_2003,SB03 Coringa 6,M0122,,
+Bouillon_et_al_2003,SB03 Coringa 7,M0123,,
+Bouillon_et_al_2003,SB03 Coringa 8,M0124,,
+Bouillon_et_al_2003,SB03 Coringa 9,M0125,,
+Bouillon_et_al_2003,SB03 Coringa 10,M0126,,
+Bouillon_et_al_2003,SB03 Coringa 11,M0127,,
+Bouillon_et_al_2003,SB03 Coringa 12,M0128,,
+Bouillon_et_al_2003,SB03 Coringa 13,M0129,,
+Bouillon_et_al_2003,SB03 Coringa 14,M0130,,
+Bouillon_et_al_2003,SB03 Coringa 15,M0131,,
+Bouillon_et_al_2003,SB03 Coringa 16,M0132,,
+Bouillon_et_al_2003,SB03 Coringa 17,M0133,,
+Bouillon_et_al_2003,SB03 Coringa 18,M0134,,
+Bouillon_et_al_2003,SB03 Coringa 19,M0135,,
+Bouillon_et_al_2003,SB03 Coringa 20,M0136,,
+Bouillon_et_al_2003,SB03 Coringa 21,M0137,,
+Bouillon_et_al_2003,SB03 Coringa 22,M0138,,
+Bouillon_et_al_2003,SB03 Coringa 23,M0139,,
+Bouillon_et_al_2003,SB03 Galle Excoecarcia 1,M0140,,
+Bouillon_et_al_2003,SB03 Galle Excoecarcia 2,M0141,,
+Bouillon_et_al_2003,SB03 Galle Excoecarcia 3,M0142,,
+Bouillon_et_al_2003,SB03 Galle Excoecarcia 4,M0143,,
+Bouillon_et_al_2003,SB03 Galle Excoecarcia 5,M0144,,
+Bouillon_et_al_2003,SB03 Galle Excoecarcia 6,M0145,,
+Bouillon_et_al_2003,SB03 Galle Excoecarcia 7,M0146,,
+Bouillon_et_al_2003,SB03 Galle Excoecarcia 8,M0147,,
+Bouillon_et_al_2003,SB03 Galle Rhizophora 1,M0148,,
+Bouillon_et_al_2003,SB03 Galle Rhizophora 2,M0149,,
+Bouillon_et_al_2003,SB03 Galle Rhizophora 3,M0150,,
+Bouillon_et_al_2003,SB03 Galle Rhizophora 4,M0151,,
+Bouillon_et_al_2003,SB03 Galle Rhizophora 5,M0152,,
+Bouillon_et_al_2003,SB03 Galle Rhizophora 6,M0153,,
+Bouillon_et_al_2003,SB03 Galle Rhizophora 7,M0154,,
+Bouillon_et_al_2003,SB03 Galle Rhizophora 8,M0155,,
+Bouillon_et_al_2003,SB03 Pambala Avicennia 1,M0156,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Avicennia 2,M0157,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Avicennia 3,M0158,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Avicennia 4,M0159,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Avicennia 5,M0160,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Avicennia 6,M0161,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Avicennia 7,M0162,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Avicennia 8,M0163,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Rhizophora 1,M0164,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Rhizophora 2,M0165,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Rhizophora 3,M0166,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Rhizophora 4,M0167,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Rhizophora 5,M0168,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Rhizophora 6,M0169,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Rhizophora 7,M0170,54.0,326.0
+Bouillon_et_al_2003,SB03 Pambala Rhizophora 8,M0171,54.0,326.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_1,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_10,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_11,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_12,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_13,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_14,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_15,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_16,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_17,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_18,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_2,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_3,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_4,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_5,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_6,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_7,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_8,58.0,231.0
+Bouillon_et_al_2004,Gazi_bay,Bouillon_et_al_2004_9,58.0,231.0
+Bouillon_et_al_2004_FEMS,SB04FEMS Pambala Rhizophora,M0665,54.0,326.0
+Bouillon_et_al_2004_FEMS,SB04FEMS Pambala Bruguiera,M0666,54.0,326.0
+Bouillon_et_al_2004_FEMS,SB04FEMS Pambala Avicennia,M0667,54.0,326.0
+Bouillon_et_al_2004_FEMS,SB04FEMS Pambala Planted Rhizophora,M0668,54.0,326.0
+Bouillon_et_al_2004_FEMS,SB04FEMS Pambala Excoecaria,M0669,54.0,326.0
+Bouillon_et_al_2004_FEMS,SB04FEMS Pambala Lumnitzera,M0670,54.0,326.0
+Bouillon_et_al_2004_FEMS,SB04FEMS Pichavaram Mixed,M0671,64.0,341.0
+Bouillon_et_al_2004_FEMS,SB04FEMS Pichavaram Avicennia,M0672,64.0,341.0
+Bouillon_et_al_2004_FEMS,SB04FEMS Chunnambar,M0673,,
+Boyd_2012,Blackbird_Creek_Marsh,BBRC1,50.0,168.0
+Boyd_2012,Blackbird_Creek_Marsh,BBRC2,48.0,174.0
+Boyd_2012,Little_Creek_Marsh,LC1,,
+Boyd_2012,Little_Creek_Marsh,LC2,,
+Boyd_2012,Little_Creek_Marsh,LC3,,
+Boyd_2012,Port_Mahon_Marsh,MH1,,
+Boyd_2012,Port_Mahon_Marsh,MH2,53.0,186.0
+Boyd_2012,Port_Mahon_Marsh,MH3,52.0,180.0
+Boyd_2012,Broad_Dyke_Marsh,NCBD1,52.0,201.0
+Boyd_2012,Broad_Dyke_Marsh,NCBD2,51.0,183.0
+Boyd_2012,Broad_Dyke_Marsh,NCBD3,54.0,210.0
+Boyd_2012,Buttonwood_Marsh,NCBW1,,
+Boyd_2012,Buttonwood_Marsh,NCBW2,55.0,179.0
+Boyd_2012,Buttonwood_Marsh,NCBW3,55.0,173.0
+Boyd_2012,Gambacorta_Marsh,NCGB1,,
+Boyd_2012,Gambacorta_Marsh,NCGB2,,
+Boyd_2012,Gambacorta_Marsh,NCGB3,55.0,213.0
+Boyd_2012,Lukens_Marsh,NCLM1,53.0,183.0
+Boyd_2012,Lukens_Marsh,NCLM2,53.0,183.0
+Boyd_2012,Lukens_Marsh,NCLM3,53.0,190.0
+Boyd_2012,Rivers_Edge_Marsh,NCRE1,,
+Boyd_2012,Rivers_Edge_Marsh,NCRE2,53.0,231.0
+Boyd_2012,Rivers_Edge_Marsh,NCRE3,,
+Boyd_2012,Pickering_Beach_Marsh,PK1,52.0,197.0
+Boyd_2012,Pickering_Beach_Marsh,PK2,,
+Boyd_2012,Pickering_Beach_Marsh,PK3,,
+Boyd_2012,Ted_Harvey_Conservation_Area,TH1,54.0,215.0
+Boyd_2012,Ted_Harvey_Conservation_Area,TH2,55.0,213.0
+Boyd_2012,Ted_Harvey_Conservation_Area,TH3,55.0,200.0
+Boyd_2012,Ted_Harvey_Conservation_Area,TH4,53.0,199.0
+Boyd_2012,Ted_Harvey_Conservation_Area,TH5,,
+Boyd_2012,Ted_Harvey_Conservation_Area,TH6,,
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM1,53.0,164.0
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM10,52.0,213.0
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM11,50.0,221.0
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM12,52.0,278.0
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM2,56.0,169.0
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM3,55.0,192.0
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM4,,
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM5,,
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM6,48.0,191.0
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM7,51.0,159.0
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM8,,
+Boyd_and_Sommerfield_2016,Prime_Hook_National_Wildlife_Refuge,PM9,52.0,231.0
+Boyd_et_al_2017,Channel_Creek,CC1,,
+Boyd_et_al_2017,Channel_Creek,CC2,,
+Boyd_et_al_2017,Channel_Creek,CC3,52.0,168.0
+Boyd_et_al_2017,Dennis_Creek,DN1,51.0,81.0
+Boyd_et_al_2017,Dennis_Creek,DN2,51.0,74.0
+Boyd_et_al_2017,Dennis_Creek,DN3,49.0,65.0
+Boyd_et_al_2017,Dividing_Creek,DV1,,
+Boyd_et_al_2017,Dividing_Creek,DV2,49.0,143.0
+Boyd_et_al_2017,Dividing_Creek,DV3,49.0,139.0
+Boyd_et_al_2017,Island_Beach_State_Park,IB1,,
+Boyd_et_al_2017,Island_Beach_State_Park,IB2,56.0,133.0
+Boyd_et_al_2017,Island_Beach_State_Park,IB3,56.0,133.0
+Boyd_et_al_2017,Maurice_River,MR1,51.0,91.0
+Boyd_et_al_2017,Maurice_River,MR2,50.0,111.0
+Boyd_et_al_2017,Maurice_River,MR3,50.0,99.0
+Boyd_et_al_2017,Reedy_Creek,RC1,,
+Boyd_et_al_2017,Reedy_Creek,RC2,50.0,136.0
+Boyd_et_al_2017,Reedy_Creek,RC3,48.0,120.0
+Breithaupt_et_al_2014,WSC-5,SH3-1,67.0,268.0
+Breithaupt_et_al_2014,WSC-5,SH3-3,67.0,268.0
+Breithaupt_et_al_2014,WSC-5,SH3-5,69.0,255.0
+Breithaupt_et_al_2014,WSC-5,SH3-7,67.0,268.0
+Breithaupt_et_al_2014,WSC-5,SH3-8,67.0,268.0
+Breithaupt_et_al_2014,WSC-5,SH3-9,67.0,268.0
+Breithaupt_et_al_2017,Ten_Thousand_Islands,TTI1,70.0,171.0
+Breithaupt_et_al_2017,Ten_Thousand_Islands,TTI2,,
+Breithaupt_et_al_2017,Ten_Thousand_Islands,TTI3,67.0,189.0
+Breithaupt_et_al_2017,Ten_Thousand_Islands,TTI4,69.0,186.0
+Breithaupt_et_al_2017,Ten_Thousand_Islands,TTI5,,
+Breithaupt_et_al_2017,Broad_River,WSC11,70.0,218.0
+Breithaupt_et_al_2017,Broad_River,WSC12,70.0,213.0
+Breithaupt_et_al_2017,Broad_River,WSC13_2,70.0,237.0
+Breithaupt_et_al_2017,Harney_River,WSC07,70.0,214.0
+Breithaupt_et_al_2017,Harney_River,WSC08A,69.0,199.0
+Breithaupt_et_al_2017,Harney_River,WSC08B,69.0,199.0
+Breithaupt_et_al_2017,Harney_River,WSC09,71.0,212.0
+Breithaupt_et_al_2017,Harney_River,WSC10_1,70.0,254.0
+Breithaupt_et_al_2017,Shark_River,WSC01,70.0,221.0
+Breithaupt_et_al_2017,Shark_River,WSC02A,,
+Breithaupt_et_al_2017,Shark_River,WSC02B,,
+Breithaupt_et_al_2017,Shark_River,WSC03,70.0,251.0
+Breithaupt_et_al_2017,Shark_River,WSC04_1,69.0,263.0
+Breithaupt_et_al_2017,Shark_River,WSC05,68.0,277.0
+Breithaupt_et_al_2017,Shark_River,WSC06_2,67.0,276.0
+Breithaupt_et_al_2020,NMg,CCB2,,
+Breithaupt_et_al_2020,NMg,BWB1A,,
+Breithaupt_et_al_2020,NMg,UFU1A,,
+Breithaupt_et_al_2020,SMg,WSC2A,,
+Breithaupt_et_al_2020,SMs,WSC2B,,
+Breithaupt_et_al_2020,SMg,WSC8A,69.0,199.0
+Breithaupt_et_al_2020,SMs,WSC8B,71.0,199.0
+Brown_and_Rajkaran_2020,Berg,Berg-summer-surface sample-1,,
+Brown_and_Rajkaran_2020,Berg,Berg-summer-surface sample-2,,
+Brown_and_Rajkaran_2020,Berg,Berg-summer-surface sample-3,,
+Brown_and_Rajkaran_2020,Berg,Berg-summer-surface sample-4,,
+Brown_and_Rajkaran_2020,Berg,Berg-summer-surface sample-5,,
+Brown_and_Rajkaran_2020,Berg,Berg-summer-surface sample-6,,
+Brown_and_Rajkaran_2020,Berg,Berg-summer-surface sample-7,,
+Brown_and_Rajkaran_2020,Berg,Berg-summer-surface sample-8,,
+Brown_and_Rajkaran_2020,Berg,Berg-summer-surface sample-9,,
+Brown_and_Rajkaran_2020,Berg,Berg-winter-surface sample-1,,
+Brown_and_Rajkaran_2020,Berg,Berg-winter-surface sample-2,,
+Brown_and_Rajkaran_2020,Berg,Berg-winter-surface sample-3,,
+Brown_and_Rajkaran_2020,Berg,Berg-winter-surface sample-4,,
+Brown_and_Rajkaran_2020,Berg,Berg-winter-surface sample-5,,
+Brown_and_Rajkaran_2020,Berg,Berg-winter-surface sample-6,,
+Brown_and_Rajkaran_2020,Berg,Berg-winter-surface sample-7,,
+Brown_and_Rajkaran_2020,Berg,Berg-winter-surface sample-8,,
+Brown_and_Rajkaran_2020,Berg,Berg-winter-surface sample-9,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-summer-surface sample-1,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-summer-surface sample-2,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-summer-surface sample-3,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-summer-surface sample-4,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-summer-surface sample-5,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-summer-surface sample-6,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-summer-surface sample-7,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-summer-surface sample-8,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-summer-surface sample-9,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-winter-surface sample-1,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-winter-surface sample-2,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-winter-surface sample-3,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-winter-surface sample-4,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-winter-surface sample-5,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-winter-surface sample-6,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-winter-surface sample-7,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-winter-surface sample-8,,
+Brown_and_Rajkaran_2020,Heuningnes,Heuningnes-winter-surface sample-9,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-summer-surface sample-1,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-summer-surface sample-2,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-summer-surface sample-3,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-summer-surface sample-4,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-summer-surface sample-5,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-summer-surface sample-6,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-summer-surface sample-7,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-summer-surface sample-8,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-summer-surface sample-9,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-winter-surface sample-1,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-winter-surface sample-2,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-winter-surface sample-3,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-winter-surface sample-4,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-winter-surface sample-5,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-winter-surface sample-6,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-winter-surface sample-7,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-winter-surface sample-8,,
+Brown_and_Rajkaran_2020,Kwelera,Kwelera-winter-surface sample-9,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-summer-surface sample-1,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-summer-surface sample-2,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-summer-surface sample-3,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-summer-surface sample-4,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-summer-surface sample-5,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-summer-surface sample-6,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-summer-surface sample-7,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-summer-surface sample-8,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-summer-surface sample-9,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-winter-surface sample-1,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-winter-surface sample-2,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-winter-surface sample-3,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-winter-surface sample-4,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-winter-surface sample-5,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-winter-surface sample-6,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-winter-surface sample-7,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-winter-surface sample-8,,
+Brown_and_Rajkaran_2020,Langebaan,Langebaan-winter-surface sample-9,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-summer-surface sample-1,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-summer-surface sample-2,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-summer-surface sample-3,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-summer-surface sample-4,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-summer-surface sample-5,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-summer-surface sample-6,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-summer-surface sample-7,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-summer-surface sample-8,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-summer-surface sample-9,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-winter-surface sample-1,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-winter-surface sample-2,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-winter-surface sample-3,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-winter-surface sample-4,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-winter-surface sample-5,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-winter-surface sample-6,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-winter-surface sample-7,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-winter-surface sample-8,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-winter-surface sample-9,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-summer-surface sample-1,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-summer-surface sample-2,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-summer-surface sample-3,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-summer-surface sample-4,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-summer-surface sample-5,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-summer-surface sample-6,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-summer-surface sample-7,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-summer-surface sample-8,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-summer-surface sample-9,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-winter-surface sample-1,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-winter-surface sample-2,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-winter-surface sample-3,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-winter-surface sample-4,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-winter-surface sample-5,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-winter-surface sample-6,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-winter-surface sample-7,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-winter-surface sample-8,,
+Brown_and_Rajkaran_2020,Olifants,Olifants-winter-surface sample-9,,
+Brown_and_Rajkaran_2020,Nahoon,Nahoon-Avicennia marina-core 1,,
+Brown_and_Rajkaran_2020,Kobonqaba,Kobonqaba-Zostera capensis-core 1,,
+Brown_et_al_2024,OREGON_YAQUINA_WINANT,WINANT,,
+Brown_et_al_2024,OREGON_YAQUINA_CRITESERS,CRITESERS,51.0,239.0
+Brown_et_al_2024,OREGON_YAQUINA_POOLE,POOLE SLOUGH,51.0,231.0
+Brown_et_al_2024,OREGON_YAQUINA_MCAFFREY,MCAFFREY SLOUGH,52.0,186.0
+Brown_et_al_2024,OREGON_ALSEA_54C,ALSEA 54C,,
+Brown_et_al_2024,OREGON_ALSEA_1A,ALSEA 1A,53.0,200.0
+Brown_et_al_2024,OREGON_ALSEA_63,ALSEA 63,,
+Brown_et_al_2024,OREGON_SALMON_21,SALMON 21,53.0,263.0
+Brown_et_al_2024,OREGON_SALMON_40C,SALMON 40C,52.0,265.0
+Brown_et_al_2024,OREGON_ALSEA_02,ALSEA 02,,
+Brown_et_al_2024,OREGON_TILL_02,TILLAMOOK 02,55.0,289.0
+Brown_et_al_2024,OREGON_NEST_17,NESTUCCA 17,55.0,316.0
+Brown_et_al_2024,OREGON_NEST_49,NESTUCCA 49,52.0,308.0
+Brown_et_al_2024,OREGON_COQ_2,COQUILLE 2,,
+Brown_et_al_2024,OREGON_COQ_3,COQUILLE 3,,
+Brown_et_al_2024,OREGON_NET_19,NETARTS 19,52.0,232.0
+Brown_et_al_2024,OREGON_NET_20,NETARTS 20,,
+Brown_et_al_2024,OREGON_YAQ_CRITESERS_2,CRITESERS 2,51.0,239.0
+Brown_et_al_2024,OREGON_COOS_HIDDENHIGH,HIDDEN HIGH,,
+Brown_et_al_2024,OREGON_COOS_HIDDENLOW,HIDDEN LOW,,
+Brown_et_al_2024,OREGON_COOS_RHODESLOW,RHODES LOW,,
+Brown_et_al_2024,OREGON_COOS_RHODESHIGH,RHODES HIGH,,
+Brown_et_al_2024,OREGON_COOS_FREDRICKSONSOUTHLOW,FREDRICKSON SOUTH LOW,49.0,165.0
+Brown_et_al_2024,OREGON_COOS_FREDRICKSONSOUTHHIGH,FREDRICKSON SOUTH HIGH,49.0,165.0
+Brown_et_al_2024,OREGON_COOS_FREDRICKSON RESTORATION LOW,FREDRICKSON RESTORATION LOW,49.0,165.0
+Brown_et_al_2024,OREGON_COOS_FREDRICKSON RESTORATION HIGH,FREDRICKSON RESTORATION HIGH,49.0,165.0
+Brown_et_al_2024,OREGON_COOS_VALINO ISLAND LOW,VALINO ISLAND LOW,,
+Brown_et_al_2024,OREGON_COOS_MANGAN PASTURE LOW,MANGAN PASTURE LOW,51.0,147.0
+Brown_et_al_2024,OREGON_COOS_MANGAN MARSH HIGH,MANGAN MARSH HIGH,,
+Brown_et_al_2024,OREGON_COOS_HAMPEL MARSH,HAMPEL MARSH,49.0,173.0
+Brown_et_al_2024,OREGON_COOS_HAMPEL PASTURE,HAMPEL PASTURE,49.0,173.0
+Brown_et_al_2024,OREGON_COOS_MANGAN PASTURE B,MANGAN PASTURE B,,
+Brown_et_al_2024,OREGON_COOS_MANGAN RESTORATION,MANGAN RESTORATION,,
+Brown_et_al_2024,OREGON_COOS_FERRIE MARSH LOW,FERRIE MARSH LOW,,
+Brown_et_al_2024,OREGON_COOS_VALINO ISLAND ISLAND,VALINO ISLAND ISLAND,,
+Brown_et_al_2024,OREGON_COOS_KENTUCK MARSH,KENTUCK MARSH,,
+Brown_et_al_2024,OREGON_COOS_BULL ISLAND SOUTH,BULL ISLAND SOUTH,54.0,303.0
+Brown_et_al_2024,OREGON_COOS_BULL ISLAND NORTH HIGH,BULL ISLAND NORTH HIGH,54.0,303.0
+Brown_et_al_2024,OREGON_COOS_DANGER LOW,DANGER LOW,49.0,170.0
+Brown_et_al_2024,OREGON_COOS_DANGER HIGH,DANGER HIGH,49.0,170.0
+Brown_et_al_2024,OREGON_COOS_KUNZ,KUNZ,49.0,175.0
+Brunskill_et_al_2002,GJB02 586,M1306,57.0,212.0
+Brunskill_et_al_2002,GJB02 584,M1307,57.0,231.0
+Brunskill_et_al_2002,GJB02 582,M1308,55.0,292.0
+Brunskill_et_al_2004,GJB04 1,M0961,50.0,286.0
+Brunskill_et_al_2004,GJB04 3,M0962,49.0,250.0
+Brunskill_et_al_2004,GJB04 4,M0963,49.0,271.0
+Brunskill_et_al_2004,GJB04 5,M0964,50.0,269.0
+Bryant_and_Chabreck_1998,MI_U1_impounded,MI_U1_impounded,57.0,394.0
+Bryant_and_Chabreck_1998,MI_U1_natural,MI_U1_natural,57.0,394.0
+Bryant_and_Chabreck_1998,RFL_U14_impounded,RFL_U14_impounded,58.0,335.0
+Bryant_and_Chabreck_1998,RFL_U14_natural,RFL_U14_natural,58.0,335.0
+Bryant_and_Chabreck_1998,RFL_U15_impounded,RFL_U15_impounded,59.0,329.0
+Bryant_and_Chabreck_1998,RFL_U15_natural,RFL_U15_natural,59.0,329.0
+Bryant_and_Chabreck_1998,S_NWR_U3_impounded,S_NWR_U3_impounded,,
+Bryant_and_Chabreck_1998,S_NWR_U3_natural,S_NWR_U3_natural,,
+Buffington_et_al_2020,Miner_Slough,MS-C1,,
+Bukoski_et_al_2017,KB1 Core 1,M1532,,
+Bukoski_et_al_2017,KB1 Core 2,M1533,,
+Bukoski_et_al_2017,KB2 Core 1,M1534,,
+Bukoski_et_al_2017,KB2 Core 2,M1535,,
+Bukoski_et_al_2017,KB3 Core 1,M1536,,
+Bukoski_et_al_2017,KB3 Core 2,M1537,,
+Bukoski_et_al_2017,KB4 Core 1,M1538,,
+Bukoski_et_al_2017,KB4 Core 2,M1539,,
+Bukoski_et_al_2017,KB5 Core 1,M1540,,
+Bukoski_et_al_2017,KB5 Core 2,M1541,,
+Bukoski_et_al_2017,KB6 Core 1,M1542,,
+Bukoski_et_al_2017,KB6 Core 2,M1543,,
+Bukoski_et_al_2017,KB7 Core 1,M1544,,
+Bukoski_et_al_2017,KB7 Core 2,M1545,,
+Bukoski_et_al_2017,PP1 Core 1,M1546,,
+Bukoski_et_al_2017,PP1 Core 2,M1547,,
+Bukoski_et_al_2017,PP2 Core 1,M1548,,
+Bukoski_et_al_2017,PP2 Core 2,M1549,,
+Bukoski_et_al_2017,PP3 Core 1,M1550,,
+Bukoski_et_al_2017,PP3 Core 2,M1551,,
+Bukoski_et_al_2017,PP4 Core 1,M1552,,
+Bukoski_et_al_2017,PP4 Core 2,M1553,,
+Bukoski_et_al_2017,PP5 Core 1,M1554,,
+Bukoski_et_al_2017,PP5 Core 2,M1555,,
+Bukoski_et_al_2017,PP6 Core 1,M1556,,
+Bukoski_et_al_2017,PP6 Core 2,M1557,,
+Bukoski_et_al_2017,PP7 Core 1,M1558,,
+Bukoski_et_al_2017,PP7 Core 2,M1559,,
+Bukoski_et_al_2017,PP8 Core 1,M1560,,
+Bukoski_et_al_2017,PP8 Core 2,M1561,,
+Bukoski_et_al_2017,PP9 Core 1,M1562,,
+Bukoski_et_al_2017,PP9 Core 2,M1563,,
+Bukoski_et_al_2017,PP10 Core 1,M1564,,
+Bukoski_et_al_2017,PP10 Core 2,M1565,,
+Bukoski_et_al_2017,QN1 Core 1,M1566,,
+Bukoski_et_al_2017,QN1 Core 2,M1567,,
+Bukoski_et_al_2017,QN2 Core 1,M1568,,
+Bukoski_et_al_2017,QN2 Core 2,M1569,,
+Bukoski_et_al_2017,QN3 Core 1,M1570,,
+Bukoski_et_al_2017,QN3 Core 2,M1571,,
+Bukoski_et_al_2017,HP1 Core 1,M1572,,
+Bukoski_et_al_2017,HP1 Core 2,M1573,,
+Bukoski_et_al_2017,HP2 Core 1,M1574,,
+Bukoski_et_al_2017,HP2 Core 2,M1575,,
+Bukoski_et_al_2017,HP3 Core 1,M1576,,
+Bukoski_et_al_2017,HP3 Core 2,M1577,,
+Bukoski_et_al_2017,ND Core 1,M1578,60.0,335.0
+Bukoski_et_al_2017,KL3 Core 1,M1579,55.0,293.0
+Bukoski_et_al_2017,KL3 Core 2,M1580,55.0,293.0
+Bukoski_et_al_2017,KL5 Core 1,M1581,55.0,293.0
+Bukoski_et_al_2017,KL5 Core 2,M1582,55.0,293.0
+Bukoski_et_al_2017,KL8 Core 1,M1583,55.0,293.0
+Bukoski_et_al_2017,KL8 Core 2,M1584,55.0,293.0
+Bukoski_et_al_2017,AB1 Core 1,M1585,54.0,380.0
+Bukoski_et_al_2017,AM1 Core 1,M1586,57.0,369.0
+Bukoski_et_al_2017,VR2 Core 1,M1587,60.0,384.0
+Bukoski_et_al_2017,VR3 Core 1,M1588,60.0,384.0
+Bukoski_et_al_2017,VR4 Core 1,M1589,60.0,384.0
+Bukoski_et_al_2020,Krabi_River_Estuary_178,Krabi_River_Estuary_178_563,54.0,306.0
+Bukoski_et_al_2020,Krabi_River_Estuary_178,Krabi_River_Estuary_178_564,54.0,306.0
+Bukoski_et_al_2020,Krabi_River_Estuary_178,Krabi_River_Estuary_178_565,54.0,306.0
+Bukoski_et_al_2020,Krabi_River_Estuary_178,Krabi_River_Estuary_178_566,54.0,306.0
+Bukoski_et_al_2020,Krabi_River_Estuary_179,Krabi_River_Estuary_179_568,,
+Bukoski_et_al_2020,Krabi_River_Estuary_179,Krabi_River_Estuary_179_569,,
+Bukoski_et_al_2020,Krabi_River_Estuary_179,Krabi_River_Estuary_179_570,,
+Bukoski_et_al_2020,Krabi_River_Estuary_179,Krabi_River_Estuary_179_571,,
+Bukoski_et_al_2020,Krabi_River_Estuary_180,Krabi_River_Estuary_180_573,54.0,306.0
+Bukoski_et_al_2020,Krabi_River_Estuary_180,Krabi_River_Estuary_180_574,54.0,310.0
+Bukoski_et_al_2020,Krabi_River_Estuary_180,Krabi_River_Estuary_180_575,54.0,310.0
+Bukoski_et_al_2020,Krabi_River_Estuary_180,Krabi_River_Estuary_180_576,54.0,310.0
+Bukoski_et_al_2020,Krabi_River_Estuary_181,Krabi_River_Estuary_181_578,54.0,282.0
+Bukoski_et_al_2020,Krabi_River_Estuary_181,Krabi_River_Estuary_181_579,54.0,282.0
+Bukoski_et_al_2020,Krabi_River_Estuary_181,Krabi_River_Estuary_181_580,54.0,282.0
+Bukoski_et_al_2020,Krabi_River_Estuary_181,Krabi_River_Estuary_181_581,53.0,290.0
+Bukoski_et_al_2020,Krabi_River_Estuary_182,Krabi_River_Estuary_182_583,53.0,284.0
+Bukoski_et_al_2020,Krabi_River_Estuary_182,Krabi_River_Estuary_182_584,53.0,284.0
+Bukoski_et_al_2020,Krabi_River_Estuary_182,Krabi_River_Estuary_182_586,53.0,284.0
+Bukoski_et_al_2020,Krabi_River_Estuary_182,Krabi_River_Estuary_182_587,53.0,284.0
+Bukoski_et_al_2020,Krabi_River_Estuary_183,Krabi_River_Estuary_183_588,53.0,290.0
+Bukoski_et_al_2020,Krabi_River_Estuary_183,Krabi_River_Estuary_183_589,53.0,290.0
+Bukoski_et_al_2020,Krabi_River_Estuary_183,Krabi_River_Estuary_183_590,53.0,290.0
+Bukoski_et_al_2020,Krabi_River_Estuary_183,Krabi_River_Estuary_183_591,54.0,289.0
+Bukoski_et_al_2020,Krabi_River_Estuary_184,Krabi_River_Estuary_184_593,,
+Bukoski_et_al_2020,Krabi_River_Estuary_184,Krabi_River_Estuary_184_594,,
+Bukoski_et_al_2020,Krabi_River_Estuary_184,Krabi_River_Estuary_184_596,53.0,312.0
+Bukoski_et_al_2020,Krabi_River_Estuary_184,Krabi_River_Estuary_184_597,53.0,312.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_185,Pak_Panang_Mangrove_185_599,53.0,345.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_185,Pak_Panang_Mangrove_185_600,53.0,339.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_185,Pak_Panang_Mangrove_185_601,52.0,345.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_185,Pak_Panang_Mangrove_185_602,52.0,345.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_186,Pak_Panang_Mangrove_186_603,53.0,356.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_186,Pak_Panang_Mangrove_186_605,53.0,356.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_186,Pak_Panang_Mangrove_186_606,53.0,356.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_186,Pak_Panang_Mangrove_186_607,53.0,356.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_187,Pak_Panang_Mangrove_187_609,52.0,359.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_187,Pak_Panang_Mangrove_187_610,52.0,359.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_187,Pak_Panang_Mangrove_187_611,52.0,359.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_187,Pak_Panang_Mangrove_187_612,52.0,359.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_188,Pak_Panang_Mangrove_188_613,51.0,321.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_188,Pak_Panang_Mangrove_188_614,51.0,321.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_188,Pak_Panang_Mangrove_188_615,51.0,321.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_188,Pak_Panang_Mangrove_188_617,51.0,321.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_189,Pak_Panang_Mangrove_189_618,52.0,364.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_189,Pak_Panang_Mangrove_189_620,52.0,364.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_189,Pak_Panang_Mangrove_189_621,52.0,364.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_189,Pak_Panang_Mangrove_189_622,52.0,364.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_190,Pak_Panang_Mangrove_190_623,54.0,335.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_190,Pak_Panang_Mangrove_190_624,54.0,335.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_190,Pak_Panang_Mangrove_190_626,54.0,335.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_190,Pak_Panang_Mangrove_190_627,54.0,335.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_191,Pak_Panang_Mangrove_191_628,52.0,371.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_191,Pak_Panang_Mangrove_191_629,52.0,371.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_191,Pak_Panang_Mangrove_191_630,52.0,371.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_191,Pak_Panang_Mangrove_191_631,52.0,371.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_192,Pak_Panang_Mangrove_192_634,53.0,358.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_192,Pak_Panang_Mangrove_192_635,53.0,358.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_192,Pak_Panang_Mangrove_192_636,53.0,358.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_192,Pak_Panang_Mangrove_192_637,53.0,358.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_193,Pak_Panang_Mangrove_193_638,53.0,352.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_193,Pak_Panang_Mangrove_193_639,53.0,352.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_193,Pak_Panang_Mangrove_193_641,53.0,352.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_193,Pak_Panang_Mangrove_193_642,54.0,354.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_194,Pak_Panang_Mangrove_194_643,52.0,336.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_194,Pak_Panang_Mangrove_194_644,52.0,336.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_194,Pak_Panang_Mangrove_194_645,52.0,336.0
+Bukoski_et_al_2020,Pak_Panang_Mangrove_194,Pak_Panang_Mangrove_194_646,52.0,336.0
+Bukoski_et_al_2020,Palian_River_Estuary_195,Palian_River_Estuary_195_648,51.0,252.0
+Bukoski_et_al_2020,Palian_River_Estuary_195,Palian_River_Estuary_195_649,51.0,252.0
+Bukoski_et_al_2020,Palian_River_Estuary_195,Palian_River_Estuary_195_650,51.0,252.0
+Bukoski_et_al_2020,Palian_River_Estuary_195,Palian_River_Estuary_195_651,51.0,250.0
+Bukoski_et_al_2020,Palian_River_Estuary_196,Palian_River_Estuary_196_652,51.0,274.0
+Bukoski_et_al_2020,Palian_River_Estuary_196,Palian_River_Estuary_196_653,51.0,272.0
+Bukoski_et_al_2020,Palian_River_Estuary_196,Palian_River_Estuary_196_654,51.0,272.0
+Bukoski_et_al_2020,Palian_River_Estuary_197,Palian_River_Estuary_197_655,52.0,264.0
+Bukoski_et_al_2020,Palian_River_Estuary_197,Palian_River_Estuary_197_656,52.0,264.0
+Bukoski_et_al_2020,Palian_River_Estuary_198,Palian_River_Estuary_198_658,51.0,274.0
+Bukoski_et_al_2020,Palian_River_Estuary_198,Palian_River_Estuary_198_659,51.0,274.0
+Bukoski_et_al_2020,Palian_River_Estuary_198,Palian_River_Estuary_198_660,51.0,274.0
+Bukoski_et_al_2020,Palian_River_Estuary_198,Palian_River_Estuary_198_661,51.0,274.0
+Bukoski_et_al_2020,Palian_River_Estuary_199,Palian_River_Estuary_199_663,52.0,223.0
+Bukoski_et_al_2020,Palian_River_Estuary_199,Palian_River_Estuary_199_664,52.0,223.0
+Bukoski_et_al_2020,Palian_River_Estuary_199,Palian_River_Estuary_199_665,52.0,223.0
+Bukoski_et_al_2020,Palian_River_Estuary_200,Palian_River_Estuary_200_667,,
+Bukoski_et_al_2020,Palian_River_Estuary_200,Palian_River_Estuary_200_668,,
+Bukoski_et_al_2020,Palian_River_Estuary_200,Palian_River_Estuary_200_669,,
+Bukoski_et_al_2020,Palian_River_Estuary_200,Palian_River_Estuary_200_670,,
+Bukoski_et_al_2020,Palian_River_Estuary_201,Palian_River_Estuary_201_671,,
+Bukoski_et_al_2020,Palian_River_Estuary_201,Palian_River_Estuary_201_672,,
+Bukoski_et_al_2020,Palian_River_Estuary_201,Palian_River_Estuary_201_673,,
+Bukoski_et_al_2020,Palian_River_Estuary_201,Palian_River_Estuary_201_674,,
+Bukoski_et_al_2020,Palian_River_Estuary_201,Palian_River_Estuary_201_675,,
+Bukoski_et_al_2020,Palian_River_Estuary_201,Palian_River_Estuary_201_676,,
+Bukoski_et_al_2020,Palian_River_Estuary_202,Palian_River_Estuary_202_677,,
+Bukoski_et_al_2020,Palian_River_Estuary_202,Palian_River_Estuary_202_678,,
+Bukoski_et_al_2020,Palian_River_Estuary_202,Palian_River_Estuary_202_679,,
+Bukoski_et_al_2020,Palian_River_Estuary_202,Palian_River_Estuary_202_680,,
+Bukoski_et_al_2020,Palian_River_Estuary_203,Palian_River_Estuary_203_681,,
+Bukoski_et_al_2020,Palian_River_Estuary_203,Palian_River_Estuary_203_682,52.0,283.0
+Bukoski_et_al_2020,Palian_River_Estuary_203,Palian_River_Estuary_203_683,52.0,283.0
+Bukoski_et_al_2020,Palian_River_Estuary_203,Palian_River_Estuary_203_684,52.0,283.0
+Bukoski_et_al_2020,Palian_River_Estuary_204,Palian_River_Estuary_204_685,,
+Bukoski_et_al_2020,Palian_River_Estuary_204,Palian_River_Estuary_204_686,,
+Bukoski_et_al_2020,Palian_River_Estuary_204,Palian_River_Estuary_204_687,,
+Bukoski_et_al_2020,Palian_River_Estuary_204,Palian_River_Estuary_204_688,,
+Bukoski_et_al_2020,Palian_River_Estuary_204,Palian_River_Estuary_204_689,,
+Bukoski_et_al_2020,Palian_River_Estuary_204,Palian_River_Estuary_204_690,,
+Bukoski_et_al_2020,Palian_River_Estuary_205,Palian_River_Estuary_205_691,52.0,283.0
+Bukoski_et_al_2020,Palian_River_Estuary_205,Palian_River_Estuary_205_692,52.0,283.0
+Bukoski_et_al_2020,Palian_River_Estuary_205,Palian_River_Estuary_205_693,52.0,283.0
+Bukoski_et_al_2020,Palian_River_Estuary_205,Palian_River_Estuary_205_694,52.0,283.0
+Bukoski_et_al_2020,Palian_River_Estuary_205,Palian_River_Estuary_205_695,52.0,283.0
+Bukoski_et_al_2020,Palian_River_Estuary_205,Palian_River_Estuary_205_696,52.0,283.0
+Bukoski_et_al_2020,Palian_River_Estuary_206,Palian_River_Estuary_206_697,,
+Bukoski_et_al_2020,Palian_River_Estuary_206,Palian_River_Estuary_206_698,,
+Bukoski_et_al_2020,Palian_River_Estuary_206,Palian_River_Estuary_206_699,,
+Bukoski_et_al_2020,Palian_River_Estuary_206,Palian_River_Estuary_206_700,,
+Bukoski_et_al_2020,Palian_River_Estuary_206,Palian_River_Estuary_206_701,,
+Bukoski_et_al_2020,Palian_River_Estuary_206,Palian_River_Estuary_206_702,,
+Bukoski_et_al_2020,Palian_River_Estuary_207,Palian_River_Estuary_207_703,52.0,244.0
+Bukoski_et_al_2020,Palian_River_Estuary_207,Palian_River_Estuary_207_704,52.0,244.0
+Bukoski_et_al_2020,Palian_River_Estuary_207,Palian_River_Estuary_207_705,52.0,244.0
+Bulmer_et_al_2016,RHB16 Whangateau,M0514,53.0,203.0
+Bulmer_et_al_2016,RHB16 Bayswater,M0515,,
+Bulmer_et_al_2016,RHB16 Mangere,M0516,,
+Bulmer_et_al_2016,RHB16 Whangamata,M0517,54.0,262.0
+Bulmer_et_al_2020,pauanui,RHB 10,,
+Bulmer_et_al_2020,pauanui,RHB 11,,
+Bulmer_et_al_2020,pauanui,RHB 12,,
+Bulmer_et_al_2020,tairua mid,RHB 31,,
+Bulmer_et_al_2020,tairua mid,RHB 32,,
+Bulmer_et_al_2020,tairua mid,RHB 33,,
+Bulmer_et_al_2020,tairua upper,RHB 1,,
+Bulmer_et_al_2020,tairua upper,RHB 2,,
+Bulmer_et_al_2020,tairua upper,RHB 3,,
+Bunzel_et_al_2019,Bay of Tumlau,TB13-1,,
+Bunzel_et_al_2019,Eider estuary,GeoHH-GIE,,
+Bunzel_et_al_2019,Friedrichskoog,GeoHH-FK,,
+Bunzel_et_al_2019,Kaiser-Wilhelm-Koog,GeoHH-KWK,,
+Burden_et_al_2018,Wallasea Island Field,Walla_19_1,64.0,400.0
+Burden_et_al_2018,Wallasea Island Field,Walla_19_2,64.0,400.0
+Burden_et_al_2018,Wallasea Island Field,Walla_19_3,64.0,400.0
+Burden_et_al_2018,Wallasea Island Field,Walla_19_4,64.0,400.0
+Burden_et_al_2018,Brandy Hole Field,Brand_20_1,62.0,292.0
+Burden_et_al_2018,Brandy Hole Field,Brand_20_2,62.0,292.0
+Burden_et_al_2018,Tollesbury Field,Tolle_21_1,62.0,289.0
+Burden_et_al_2018,Tollesbury Field,Tolle_21_2,62.0,289.0
+Burden_et_al_2018,Tollesbury Field,Tolle_21_3,62.0,289.0
+Burden_et_al_2018,Tollesbury Field,Tolle_21_4,62.0,289.0
+Burden_et_al_2018,Tollesbury Field,Tolle_21_5,62.0,289.0
+Burden_et_al_2018,Tollesbury Field,Tolle_21_6,62.0,289.0
+Burden_et_al_2018,Tollesbury,Tolle_1_1,61.0,363.0
+Burden_et_al_2018,Tollesbury,Tolle_1_2,61.0,363.0
+Burden_et_al_2018,Tollesbury,Tolle_1_3,61.0,363.0
+Burden_et_al_2018,Tollesbury,Tolle_1_4,61.0,363.0
+Burden_et_al_2018,Orplands,Orpla_2_1,,
+Burden_et_al_2018,Orplands,Orpla_2_2,,
+Burden_et_al_2018,Orplands,Orpla_2_3,,
+Burden_et_al_2018,Orplands,Orpla_2_4,,
+Burden_et_al_2018,Northey MR,North_3_1,,
+Burden_et_al_2018,Northey MR,North_3_2,,
+Burden_et_al_2018,Northey MR,North_3_3,,
+Burden_et_al_2018,Northey MR,North_3_4,,
+Burden_et_al_2018,Barrow Hill,Barro_4_1,62.0,408.0
+Burden_et_al_2018,Barrow Hill,Barro_4_2,62.0,408.0
+Burden_et_al_2018,Barrow Hill,Barro_4_3,62.0,408.0
+Burden_et_al_2018,Barrow Hill,Barro_4_4,62.0,408.0
+Burden_et_al_2018,Ferry Lane (B),Ferry_5_1,63.0,250.0
+Burden_et_al_2018,Ferry Lane (B),Ferry_5_2,63.0,250.0
+Burden_et_al_2018,Ferry Lane (B),Ferry_5_3,63.0,250.0
+Burden_et_al_2018,Ferry Lane (B),Ferry_5_4,63.0,250.0
+Burden_et_al_2018,Wallasea Island,Walla_6_1,60.0,392.0
+Burden_et_al_2018,Wallasea Island,Walla_6_2,60.0,392.0
+Burden_et_al_2018,Wallasea Island,Walla_6_3,60.0,392.0
+Burden_et_al_2018,Wallasea Island,Walla_6_4,60.0,392.0
+Burden_et_al_2018,Northey Island,North_7_1,,
+Burden_et_al_2018,Northey Island,North_7_2,,
+Burden_et_al_2018,Northey Island,North_7_3,,
+Burden_et_al_2018,Northey Island,North_7_4,,
+Burden_et_al_2018,North Fambridge,North_8_1,,
+Burden_et_al_2018,North Fambridge,North_8_2,,
+Burden_et_al_2018,North Fambridge,North_8_3,,
+Burden_et_al_2018,North Fambridge,North_8_4,,
+Burden_et_al_2018,Brandy Hole,Brand_9_1,62.0,380.0
+Burden_et_al_2018,Brandy Hole,Brand_9_2,62.0,380.0
+Burden_et_al_2018,Brandy Hole,Brand_9_3,62.0,380.0
+Burden_et_al_2018,Brandy Hole,Brand_9_4,62.0,380.0
+Burden_et_al_2018,Tollesbury Natural,Tolle_10_1,61.0,274.0
+Burden_et_al_2018,Tollesbury Natural,Tolle_10_2,61.0,274.0
+Burden_et_al_2018,Tollesbury Natural,Tolle_10_3,61.0,274.0
+Burden_et_al_2018,Tollesbury Natural,Tolle_10_4,61.0,274.0
+Burden_et_al_2018,Orplands Natural,Orpla_11_1,,
+Burden_et_al_2018,Orplands Natural,Orpla_11_2,,
+Burden_et_al_2018,Orplands Natural,Orpla_11_3,,
+Burden_et_al_2018,Orplands Natural,Orpla_11_4,,
+Burden_et_al_2018,Northey Natural,North_12_1,,
+Burden_et_al_2018,Northey Natural,North_12_2,,
+Burden_et_al_2018,Northey Natural,North_12_3,,
+Burden_et_al_2018,Northey Natural,North_12_4,,
+Burden_et_al_2018,Barrow Hill Natural,Barro_13_1,62.0,407.0
+Burden_et_al_2018,Barrow Hill Natural,Barro_13_2,62.0,407.0
+Burden_et_al_2018,Barrow Hill Natural,Barro_13_3,62.0,407.0
+Burden_et_al_2018,Barrow Hill Natural,Barro_13_4,62.0,407.0
+Burden_et_al_2018,Ferry Lane (B) Natural,Ferry_14_1,,
+Burden_et_al_2018,Ferry Lane (B) Natural,Ferry_14_2,,
+Burden_et_al_2018,Ferry Lane (B) Natural,Ferry_14_3,,
+Burden_et_al_2018,Ferry Lane (B) Natural,Ferry_14_4,,
+Burden_et_al_2018,Wallasea Island Natural,Walla_15_1,,
+Burden_et_al_2018,Wallasea Island Natural,Walla_15_2,,
+Burden_et_al_2018,Wallasea Island Natural,Walla_15_3,,
+Burden_et_al_2018,Wallasea Island Natural,Walla_15_4,,
+Burden_et_al_2018,North Fambridge Natural,North_16_1,,
+Burden_et_al_2018,North Fambridge Natural,North_16_2,,
+Burden_et_al_2018,North Fambridge Natural,North_16_3,,
+Burden_et_al_2018,North Fambridge Natural,North_16_4,,
+Burden_et_al_2018,Brandy Hole Natural,Brand_17_1,62.0,380.0
+Burden_et_al_2018,Brandy Hole Natural,Brand_17_2,62.0,380.0
+Burden_et_al_2018,Brandy Hole Natural,Brand_17_3,62.0,380.0
+Burden_et_al_2018,Brandy Hole Natural,Brand_17_4,62.0,380.0
+Burke_et_al_2022,Baldoyle Estuary,Baldoyle Estuary 1,,
+Burke_et_al_2022,Baldoyle Estuary,Baldoyle Estuary 2,,
+Burke_et_al_2022,Baldoyle Estuary,Baldoyle Estuary 3,,
+Burke_et_al_2022,Baldoyle Estuary,Baldoyle Estuary 4,,
+Burke_et_al_2022,Baldoyle Estuary,Baldoyle Estuary 5,,
+Burke_et_al_2022,Baldoyle Estuary,Baldoyle Estuary 6,,
+Burke_et_al_2022,Baldoyle Estuary,Baldoyle Estuary 7,,
+Burke_et_al_2022,Baldoyle Estuary,Baldoyle Estuary 8,,
+Burke_et_al_2022,Baldoyle Estuary,Baldoyle Estuary 9,,
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 1,,
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 10,,
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 2,,
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 3,,
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 4,,
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 5,62.0,259.0
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 6,,
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 7,,
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 8,,
+Burke_et_al_2022,Malahide Estuary,Malahide Estuary 9,,
+Burke_et_al_2022,North Bull Island (North Lagoon),North Bull Island (North Lagoon) 1,,
+Burke_et_al_2022,North Bull Island (North Lagoon),North Bull Island (North Lagoon) 2,,
+Burke_et_al_2022,North Bull Island (North Lagoon),North Bull Island (North Lagoon) 3,,
+Burke_et_al_2022,North Bull Island (North Lagoon),North Bull Island (North Lagoon) 4,,
+Burke_et_al_2022,North Bull Island (North Lagoon),North Bull Island (North Lagoon) 5,,
+Burke_et_al_2022,North Bull Island (North Lagoon),North Bull Island (North Lagoon) 6,,
+Burke_et_al_2022,North Bull Island (South Lagoon),North Bull Island (South Lagoon) 1,,
+Burke_et_al_2022,North Bull Island (South Lagoon),North Bull Island (South Lagoon) 2,,
+Burke_et_al_2022,North Bull Island (South Lagoon),North Bull Island (South Lagoon) 3,,
+Burke_et_al_2022,North Bull Island (South Lagoon),North Bull Island (South Lagoon) 5,,
+Burke_et_al_2022,North Bull Island (South Lagoon),North Bull Island (South Lagoon) 6,,
+Burke_et_al_2022,Rogerstown Esturay,Rogerstown Esturay 1,60.0,244.0
+Burke_et_al_2022,Rogerstown Esturay,Rogerstown Esturay 2,60.0,251.0
+Burke_et_al_2022,Rogerstown Esturay,Rogerstown Esturay 3,60.0,251.0
+Burke_et_al_2022,Rogerstown Esturay,Rogerstown Esturay 4,60.0,251.0
+Burke_et_al_2022,Rogerstown Esturay,Rogerstown Esturay 5,60.0,244.0
+Burke_et_al_2022,Rogerstown Esturay,Rogerstown Esturay 6,60.0,244.0
+Burke_et_al_2022,Rogerstown Esturay,Rogerstown Esturay 7,60.0,251.0
+Burke_et_al_2022,Rogerstown Esturay,Rogerstown Esturay 8,60.0,244.0
+Burns_and_Swart_1992,Jimmy_Key,Burns_and_Swart_1992_1,,
+Buzzelli_1998,Goodwin_islands,Buzzelli_1998_1,,
+Buzzelli_1998,Goodwin_islands,Buzzelli_1998_2,,
+Buzzelli_1998,Goodwin_islands,Buzzelli_1998_3,,
+C._Sanders_Submitted_to_ECSS,CJS ECSS Submit Core C,M1127,54.0,270.0
+C._Sanders_Submitted_to_ECSS,CJS ECSS Submit Core D,M1128,54.0,262.0
+C._Sanders_Unpublished,CJS Unpublished Evans Head,M1075,,
+C._Sanders_Unpublished,CJS Unpublished Ballina,M1076,,
+C._Sanders_Unpublished,CJS Unpublished Wallis Lake,M1077,,
+C._Sanders_Unpublished,CJS Unpublished Botany Bay B1,M1078,,
+C._Sanders_Unpublished,CJS Unpublished Botany Bay BB,M1079,52.0,199.0
+C._Sanders_Unpublished,CJS Unpublished Botany Bay S1,M1080,,
+C._Sanders_Unpublished,CJS Unpublished P1-1,M1109,,
+C._Sanders_Unpublished,CJS Unpublished P1-2,M1110,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P1-3,M1111,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P1-4,M1112,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P1-5,M1113,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P1-6,M1114,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P2-1,M1115,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P2-2,M1116,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P2-3,M1117,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P2-4,M1118,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P2-5,M1119,54.0,202.0
+C._Sanders_Unpublished,CJS Unpublished P2-6,M1120,57.0,198.0
+C._Sanders_Unpublished,CJS Unpublished Coffs Harbour MgM 1,M1121,,
+C._Sanders_Unpublished,CJS Unpublished Coffs Harbour U-Mg,M1122,51.0,179.0
+C._Sanders_Unpublished,CJS Unpublished Coffs Harbour MgM 2,M1123,53.0,175.0
+C._Sanders_Unpublished,CJS Unpublished Coffs Harbour LTE,M1124,,
+C._Sanders_Unpublished,CJS Unpublished Coffs Harbour LTW,M1125,53.0,175.0
+C._Sanders_Unpublished,CJS Unpublished Coffs Harbour UTE,M1126,,
+CRMS_Database,CRMS0658,CRMS0658_1,54.0,271.0
+CRMS_Database,CRMS0658,CRMS0658_2,54.0,271.0
+CRMS_Database,CRMS0658,CRMS0658_3,54.0,271.0
+CRMS_Database,CRMS0697,CRMS0697_1,53.0,257.0
+CRMS_Database,CRMS0697,CRMS0697_2,53.0,257.0
+CRMS_Database,CRMS0697,CRMS0697_3,53.0,257.0
+CRMS_Database,CRMS0581,CRMS0581_1,56.0,371.0
+CRMS_Database,CRMS0581,CRMS0581_2,56.0,371.0
+CRMS_Database,CRMS0581,CRMS0581_3,56.0,371.0
+CRMS_Database,CRMS0584,CRMS0584_1,58.0,398.0
+CRMS_Database,CRMS0584,CRMS0584_2,58.0,398.0
+CRMS_Database,CRMS0584,CRMS0584_3,58.0,398.0
+CRMS_Database,CRMS0587,CRMS0587_1,57.0,352.0
+CRMS_Database,CRMS0587,CRMS0587_2,57.0,352.0
+CRMS_Database,CRMS0587,CRMS0587_3,57.0,352.0
+CRMS_Database,CRMS0588,CRMS0588_1,58.0,383.0
+CRMS_Database,CRMS0588,CRMS0588_2,58.0,383.0
+CRMS_Database,CRMS0588,CRMS0588_3,58.0,383.0
+CRMS_Database,CRMS0589,CRMS0589_1,55.0,384.0
+CRMS_Database,CRMS0589,CRMS0589_2,55.0,384.0
+CRMS_Database,CRMS0589,CRMS0589_3,55.0,384.0
+CRMS_Database,CRMS0599,CRMS0599_1,57.0,357.0
+CRMS_Database,CRMS0599,CRMS0599_2,57.0,357.0
+CRMS_Database,CRMS0599,CRMS0599_3,57.0,357.0
+CRMS_Database,CRMS0608,CRMS0608_1,58.0,400.0
+CRMS_Database,CRMS0608,CRMS0608_2,58.0,400.0
+CRMS_Database,CRMS0608,CRMS0608_3,58.0,400.0
+CRMS_Database,CRMS0610,CRMS0610_1,58.0,344.0
+CRMS_Database,CRMS0610,CRMS0610_2,58.0,344.0
+CRMS_Database,CRMS0610,CRMS0610_3,58.0,344.0
+CRMS_Database,CRMS0614,CRMS0614_1,60.0,373.0
+CRMS_Database,CRMS0614,CRMS0614_2,60.0,373.0
+CRMS_Database,CRMS0614,CRMS0614_3,60.0,373.0
+CRMS_Database,CRMS0615,CRMS0615_1,57.0,348.0
+CRMS_Database,CRMS0615,CRMS0615_2,57.0,348.0
+CRMS_Database,CRMS0615,CRMS0615_3,57.0,348.0
+CRMS_Database,CRMS0622,CRMS0622_1,56.0,332.0
+CRMS_Database,CRMS0622,CRMS0622_2,56.0,332.0
+CRMS_Database,CRMS0622,CRMS0622_3,56.0,332.0
+CRMS_Database,CRMS0635,CRMS0635_1,56.0,334.0
+CRMS_Database,CRMS0635,CRMS0635_2,56.0,334.0
+CRMS_Database,CRMS0635,CRMS0635_3,56.0,334.0
+CRMS_Database,CRMS0638,CRMS0638_1,55.0,367.0
+CRMS_Database,CRMS0638,CRMS0638_2,55.0,367.0
+CRMS_Database,CRMS0638,CRMS0638_3,55.0,367.0
+CRMS_Database,CRMS0639,CRMS0639_1,56.0,373.0
+CRMS_Database,CRMS0639,CRMS0639_2,56.0,373.0
+CRMS_Database,CRMS0639,CRMS0639_3,56.0,373.0
+CRMS_Database,CRMS0641,CRMS0641_1,,
+CRMS_Database,CRMS0641,CRMS0641_2,,
+CRMS_Database,CRMS0641,CRMS0641_3,,
+CRMS_Database,CRMS0642,CRMS0642_1,59.0,334.0
+CRMS_Database,CRMS0642,CRMS0642_2,59.0,334.0
+CRMS_Database,CRMS0642,CRMS0642_3,59.0,334.0
+CRMS_Database,CRMS0644,CRMS0644_1,59.0,365.0
+CRMS_Database,CRMS0644,CRMS0644_2,59.0,365.0
+CRMS_Database,CRMS0644,CRMS0644_3,59.0,365.0
+CRMS_Database,CRMS0645,CRMS0645_1,,
+CRMS_Database,CRMS0645,CRMS0645_2,,
+CRMS_Database,CRMS0645,CRMS0645_3,,
+CRMS_Database,CRMS0647,CRMS0647_1,58.0,400.0
+CRMS_Database,CRMS0647,CRMS0647_2,58.0,400.0
+CRMS_Database,CRMS0647,CRMS0647_3,58.0,400.0
+CRMS_Database,CRMS0648,CRMS0648_1,57.0,337.0
+CRMS_Database,CRMS0648,CRMS0648_2,57.0,337.0
+CRMS_Database,CRMS0648,CRMS0648_3,57.0,337.0
+CRMS_Database,CRMS0650,CRMS0650_1,58.0,341.0
+CRMS_Database,CRMS0650,CRMS0650_2,58.0,341.0
+CRMS_Database,CRMS0650,CRMS0650_3,58.0,341.0
+CRMS_Database,CRMS0651,CRMS0651_1,55.0,255.0
+CRMS_Database,CRMS0651,CRMS0651_2,55.0,255.0
+CRMS_Database,CRMS0651,CRMS0651_3,55.0,255.0
+CRMS_Database,CRMS0655,CRMS0655_1,60.0,422.0
+CRMS_Database,CRMS0655,CRMS0655_2,60.0,422.0
+CRMS_Database,CRMS0655,CRMS0655_3,60.0,422.0
+CRMS_Database,CRMS0656,CRMS0656_1,56.0,335.0
+CRMS_Database,CRMS0656,CRMS0656_2,56.0,335.0
+CRMS_Database,CRMS0656,CRMS0656_3,56.0,335.0
+CRMS_Database,CRMS0660,CRMS0660_1,,
+CRMS_Database,CRMS0660,CRMS0660_2,,
+CRMS_Database,CRMS0660,CRMS0660_3,,
+CRMS_Database,CRMS0661,CRMS0661_1,57.0,358.0
+CRMS_Database,CRMS0661,CRMS0661_2,57.0,358.0
+CRMS_Database,CRMS0661,CRMS0661_3,57.0,358.0
+CRMS_Database,CRMS0662,CRMS0662_1,,
+CRMS_Database,CRMS0662,CRMS0662_2,,
+CRMS_Database,CRMS0662,CRMS0662_3,,
+CRMS_Database,CRMS0663,CRMS0663_1,,
+CRMS_Database,CRMS0663,CRMS0663_2,,
+CRMS_Database,CRMS0663,CRMS0663_3,,
+CRMS_Database,CRMS0665,CRMS0665_1,55.0,284.0
+CRMS_Database,CRMS0665,CRMS0665_2,55.0,284.0
+CRMS_Database,CRMS0665,CRMS0665_3,55.0,284.0
+CRMS_Database,CRMS0669,CRMS0669_1,57.0,326.0
+CRMS_Database,CRMS0669,CRMS0669_2,57.0,326.0
+CRMS_Database,CRMS0669,CRMS0669_3,57.0,326.0
+CRMS_Database,CRMS0672,CRMS0672_1,58.0,394.0
+CRMS_Database,CRMS0672,CRMS0672_2,58.0,394.0
+CRMS_Database,CRMS0672,CRMS0672_3,58.0,394.0
+CRMS_Database,CRMS0677,CRMS0677_1,58.0,300.0
+CRMS_Database,CRMS0677,CRMS0677_2,58.0,300.0
+CRMS_Database,CRMS0677,CRMS0677_3,58.0,300.0
+CRMS_Database,CRMS0680,CRMS0680_1,61.0,392.0
+CRMS_Database,CRMS0680,CRMS0680_2,61.0,392.0
+CRMS_Database,CRMS0680,CRMS0680_3,61.0,392.0
+CRMS_Database,CRMS0682,CRMS0682_1,57.0,370.0
+CRMS_Database,CRMS0682,CRMS0682_2,57.0,370.0
+CRMS_Database,CRMS0682,CRMS0682_3,57.0,370.0
+CRMS_Database,CRMS0683,CRMS0683_1,56.0,317.0
+CRMS_Database,CRMS0683,CRMS0683_2,56.0,317.0
+CRMS_Database,CRMS0683,CRMS0683_3,56.0,317.0
+CRMS_Database,CRMS0684,CRMS0684_1,58.0,301.0
+CRMS_Database,CRMS0684,CRMS0684_2,58.0,301.0
+CRMS_Database,CRMS0684,CRMS0684_3,58.0,301.0
+CRMS_Database,CRMS0685,CRMS0685_1,56.0,392.0
+CRMS_Database,CRMS0685,CRMS0685_2,56.0,392.0
+CRMS_Database,CRMS0685,CRMS0685_3,56.0,392.0
+CRMS_Database,CRMS0687,CRMS0687_1,,
+CRMS_Database,CRMS0687,CRMS0687_2,,
+CRMS_Database,CRMS0687,CRMS0687_3,,
+CRMS_Database,CRMS1205,CRMS1205_1,,
+CRMS_Database,CRMS1205,CRMS1205_2,,
+CRMS_Database,CRMS1205,CRMS1205_3,,
+CRMS_Database,CRMS1409,CRMS1409_1,56.0,330.0
+CRMS_Database,CRMS1409,CRMS1409_2,56.0,330.0
+CRMS_Database,CRMS1409,CRMS1409_3,56.0,330.0
+CRMS_Database,CRMS1738,CRMS1738_1,57.0,380.0
+CRMS_Database,CRMS1738,CRMS1738_2,57.0,380.0
+CRMS_Database,CRMS1738,CRMS1738_3,57.0,380.0
+CRMS_Database,CRMS1743,CRMS1743_1,58.0,352.0
+CRMS_Database,CRMS1743,CRMS1743_2,58.0,352.0
+CRMS_Database,CRMS1743,CRMS1743_3,58.0,352.0
+CRMS_Database,CRMS1838,CRMS1838_1,55.0,415.0
+CRMS_Database,CRMS1838,CRMS1838_2,55.0,415.0
+CRMS_Database,CRMS1838,CRMS1838_3,55.0,415.0
+CRMS_Database,CRMS1858,CRMS1858_1,58.0,382.0
+CRMS_Database,CRMS1858,CRMS1858_2,58.0,382.0
+CRMS_Database,CRMS1858,CRMS1858_3,58.0,382.0
+CRMS_Database,CRMS2154,CRMS2154_1,55.0,314.0
+CRMS_Database,CRMS2154,CRMS2154_2,55.0,314.0
+CRMS_Database,CRMS2154,CRMS2154_3,55.0,314.0
+CRMS_Database,CRMS2156,CRMS2156_1,,
+CRMS_Database,CRMS2156,CRMS2156_2,,
+CRMS_Database,CRMS2156,CRMS2156_3,,
+CRMS_Database,CRMS2166,CRMS2166_1,55.0,233.0
+CRMS_Database,CRMS2166,CRMS2166_2,55.0,233.0
+CRMS_Database,CRMS2166,CRMS2166_3,55.0,233.0
+CRMS_Database,CRMS2189,CRMS2189_1,58.0,310.0
+CRMS_Database,CRMS2189,CRMS2189_2,58.0,310.0
+CRMS_Database,CRMS2189,CRMS2189_3,58.0,310.0
+CRMS_Database,CRMS2219,CRMS2219_1,57.0,398.0
+CRMS_Database,CRMS2219,CRMS2219_2,57.0,398.0
+CRMS_Database,CRMS2219,CRMS2219_3,57.0,398.0
+CRMS_Database,CRMS2334,CRMS2334_1,56.0,370.0
+CRMS_Database,CRMS2334,CRMS2334_2,56.0,370.0
+CRMS_Database,CRMS2334,CRMS2334_3,56.0,370.0
+CRMS_Database,CRMS2418,CRMS2418_1,,
+CRMS_Database,CRMS2418,CRMS2418_2,,
+CRMS_Database,CRMS2418,CRMS2418_3,,
+CRMS_Database,CRMS6301,CRMS6301_1,,
+CRMS_Database,CRMS6301,CRMS6301_2,,
+CRMS_Database,CRMS6301,CRMS6301_3,,
+CRMS_Database,CRMS0498,CRMS0498_1,,
+CRMS_Database,CRMS0498,CRMS0498_2,,
+CRMS_Database,CRMS0498,CRMS0498_3,,
+CRMS_Database,CRMS0499,CRMS0499_1,56.0,371.0
+CRMS_Database,CRMS0499,CRMS0499_2,56.0,371.0
+CRMS_Database,CRMS0499,CRMS0499_3,56.0,371.0
+CRMS_Database,CRMS0504,CRMS0504_1,58.0,408.0
+CRMS_Database,CRMS0504,CRMS0504_2,58.0,408.0
+CRMS_Database,CRMS0504,CRMS0504_3,58.0,408.0
+CRMS_Database,CRMS0511,CRMS0511_1,61.0,415.0
+CRMS_Database,CRMS0511,CRMS0511_2,61.0,415.0
+CRMS_Database,CRMS0511,CRMS0511_3,61.0,415.0
+CRMS_Database,CRMS0514,CRMS0514_1,59.0,325.0
+CRMS_Database,CRMS0514,CRMS0514_2,59.0,325.0
+CRMS_Database,CRMS0514,CRMS0514_3,59.0,325.0
+CRMS_Database,CRMS0520,CRMS0520_1,57.0,375.0
+CRMS_Database,CRMS0520,CRMS0520_2,57.0,375.0
+CRMS_Database,CRMS0520,CRMS0520_3,57.0,375.0
+CRMS_Database,CRMS0522,CRMS0522_1,55.0,397.0
+CRMS_Database,CRMS0522,CRMS0522_2,55.0,397.0
+CRMS_Database,CRMS0522,CRMS0522_3,55.0,397.0
+CRMS_Database,CRMS0523,CRMS0523_1,,
+CRMS_Database,CRMS0523,CRMS0523_2,,
+CRMS_Database,CRMS0523,CRMS0523_3,,
+CRMS_Database,CRMS0524,CRMS0524_1,56.0,363.0
+CRMS_Database,CRMS0524,CRMS0524_2,56.0,363.0
+CRMS_Database,CRMS0524,CRMS0524_3,56.0,363.0
+CRMS_Database,CRMS0529,CRMS0529_1,57.0,356.0
+CRMS_Database,CRMS0529,CRMS0529_2,57.0,356.0
+CRMS_Database,CRMS0529,CRMS0529_3,57.0,356.0
+CRMS_Database,CRMS0530,CRMS0530_1,57.0,372.0
+CRMS_Database,CRMS0530,CRMS0530_2,57.0,372.0
+CRMS_Database,CRMS0530,CRMS0530_3,57.0,372.0
+CRMS_Database,CRMS0531,CRMS0531_1,56.0,387.0
+CRMS_Database,CRMS0531,CRMS0531_2,56.0,387.0
+CRMS_Database,CRMS0531,CRMS0531_3,56.0,387.0
+CRMS_Database,CRMS0532,CRMS0532_1,58.0,425.0
+CRMS_Database,CRMS0532,CRMS0532_2,58.0,425.0
+CRMS_Database,CRMS0532,CRMS0532_3,58.0,425.0
+CRMS_Database,CRMS0549,CRMS0549_1,58.0,371.0
+CRMS_Database,CRMS0549,CRMS0549_2,58.0,371.0
+CRMS_Database,CRMS0549,CRMS0549_3,58.0,371.0
+CRMS_Database,CRMS0220,CRMS0220_1,55.0,534.0
+CRMS_Database,CRMS0220,CRMS0220_2,55.0,534.0
+CRMS_Database,CRMS0220,CRMS0220_3,55.0,534.0
+CRMS_Database,CRMS0225,CRMS0225_1,54.0,514.0
+CRMS_Database,CRMS0225,CRMS0225_2,54.0,514.0
+CRMS_Database,CRMS0225,CRMS0225_3,54.0,514.0
+CRMS_Database,CRMS0232,CRMS0232_1,52.0,428.0
+CRMS_Database,CRMS0232,CRMS0232_2,52.0,428.0
+CRMS_Database,CRMS0232,CRMS0232_3,52.0,428.0
+CRMS_Database,CRMS0248,CRMS0248_1,,
+CRMS_Database,CRMS0248,CRMS0248_2,,
+CRMS_Database,CRMS0248,CRMS0248_3,,
+CRMS_Database,CRMS0251,CRMS0251_1,,
+CRMS_Database,CRMS0251,CRMS0251_2,,
+CRMS_Database,CRMS0251,CRMS0251_3,,
+CRMS_Database,CRMS0253,CRMS0253_1,,
+CRMS_Database,CRMS0253,CRMS0253_2,,
+CRMS_Database,CRMS0253,CRMS0253_3,,
+CRMS_Database,CRMS0261,CRMS0261_1,55.0,554.0
+CRMS_Database,CRMS0261,CRMS0261_2,55.0,554.0
+CRMS_Database,CRMS0261,CRMS0261_3,55.0,554.0
+CRMS_Database,CRMS3565,CRMS3565_1,,
+CRMS_Database,CRMS3565,CRMS3565_2,,
+CRMS_Database,CRMS3565,CRMS3565_3,,
+CRMS_Database,CRMS3985,CRMS3985_1,55.0,618.0
+CRMS_Database,CRMS3985,CRMS3985_2,55.0,618.0
+CRMS_Database,CRMS3985,CRMS3985_3,55.0,618.0
+CRMS_Database,CRMS4103,CRMS4103_1,,
+CRMS_Database,CRMS4103,CRMS4103_2,,
+CRMS_Database,CRMS4103,CRMS4103_3,,
+CRMS_Database,CRMS4218,CRMS4218_1,55.0,473.0
+CRMS_Database,CRMS4218,CRMS4218_2,55.0,473.0
+CRMS_Database,CRMS4218,CRMS4218_3,55.0,473.0
+CRMS_Database,CRMS4245,CRMS4245_1,,
+CRMS_Database,CRMS4245,CRMS4245_2,,
+CRMS_Database,CRMS4245,CRMS4245_3,,
+CRMS_Database,CRMS4690,CRMS4690_1,,
+CRMS_Database,CRMS4690,CRMS4690_2,,
+CRMS_Database,CRMS4690,CRMS4690_3,,
+CRMS_Database,CRMS0164,CRMS0164_1,,
+CRMS_Database,CRMS0164,CRMS0164_2,,
+CRMS_Database,CRMS0164,CRMS0164_3,,
+CRMS_Database,CRMS0175,CRMS0175_1,,
+CRMS_Database,CRMS0175,CRMS0175_2,,
+CRMS_Database,CRMS0175,CRMS0175_3,,
+CRMS_Database,CRMS0178,CRMS0178_1,,
+CRMS_Database,CRMS0178,CRMS0178_2,,
+CRMS_Database,CRMS0178,CRMS0178_3,,
+CRMS_Database,CRMS0190,CRMS0190_1,52.0,499.0
+CRMS_Database,CRMS0190,CRMS0190_2,52.0,499.0
+CRMS_Database,CRMS0190,CRMS0190_3,52.0,499.0
+CRMS_Database,CRMS0292,CRMS0292_1,,
+CRMS_Database,CRMS0292,CRMS0292_2,,
+CRMS_Database,CRMS0292,CRMS0292_3,,
+CRMS_Database,CRMS0310,CRMS0310_1,55.0,460.0
+CRMS_Database,CRMS0310,CRMS0310_2,55.0,460.0
+CRMS_Database,CRMS0310,CRMS0310_3,55.0,460.0
+CRMS_Database,CRMS0312,CRMS0312_1,56.0,523.0
+CRMS_Database,CRMS0312,CRMS0312_2,56.0,523.0
+CRMS_Database,CRMS0312,CRMS0312_3,56.0,523.0
+CRMS_Database,CRMS0318,CRMS0318_1,,
+CRMS_Database,CRMS0318,CRMS0318_2,,
+CRMS_Database,CRMS0318,CRMS0318_3,,
+CRMS_Database,CRMS0319,CRMS0319_1,55.0,510.0
+CRMS_Database,CRMS0319,CRMS0319_2,55.0,510.0
+CRMS_Database,CRMS0319,CRMS0319_3,55.0,510.0
+CRMS_Database,CRMS0335,CRMS0335_1,,
+CRMS_Database,CRMS0335,CRMS0335_2,,
+CRMS_Database,CRMS0335,CRMS0335_3,,
+CRMS_Database,CRMS0337,CRMS0337_1,,
+CRMS_Database,CRMS0337,CRMS0337_2,,
+CRMS_Database,CRMS0337,CRMS0337_3,,
+CRMS_Database,CRMS0386,CRMS0386_1,54.0,529.0
+CRMS_Database,CRMS0386,CRMS0386_2,54.0,529.0
+CRMS_Database,CRMS0386,CRMS0386_3,54.0,529.0
+CRMS_Database,CRMS0387,CRMS0387_1,54.0,471.0
+CRMS_Database,CRMS0387,CRMS0387_2,54.0,471.0
+CRMS_Database,CRMS0387,CRMS0387_3,54.0,471.0
+CRMS_Database,CRMS0397,CRMS0397_1,50.0,408.0
+CRMS_Database,CRMS0397,CRMS0397_2,50.0,408.0
+CRMS_Database,CRMS0397,CRMS0397_3,50.0,408.0
+CRMS_Database,CRMS0400,CRMS0400_1,54.0,527.0
+CRMS_Database,CRMS0400,CRMS0400_2,54.0,527.0
+CRMS_Database,CRMS0400,CRMS0400_3,54.0,527.0
+CRMS_Database,CRMS0416,CRMS0416_1,54.0,525.0
+CRMS_Database,CRMS0416,CRMS0416_2,54.0,525.0
+CRMS_Database,CRMS0416,CRMS0416_3,54.0,525.0
+CRMS_Database,CRMS0978,CRMS0978_1,55.0,493.0
+CRMS_Database,CRMS0978,CRMS0978_2,55.0,493.0
+CRMS_Database,CRMS0978,CRMS0978_3,55.0,493.0
+CRMS_Database,CRMS2825,CRMS2825_1,54.0,479.0
+CRMS_Database,CRMS2825,CRMS2825_2,54.0,479.0
+CRMS_Database,CRMS2825,CRMS2825_3,54.0,479.0
+CRMS_Database,CRMS6303,CRMS6303_1,54.0,525.0
+CRMS_Database,CRMS6303,CRMS6303_2,54.0,525.0
+CRMS_Database,CRMS6303,CRMS6303_3,54.0,525.0
+CRMS_Database,CRMS0002,CRMS0002_1,54.0,426.0
+CRMS_Database,CRMS0002,CRMS0002_2,54.0,426.0
+CRMS_Database,CRMS0002,CRMS0002_3,54.0,426.0
+CRMS_Database,CRMS3626,CRMS3626_1,54.0,348.0
+CRMS_Database,CRMS3626,CRMS3626_2,54.0,348.0
+CRMS_Database,CRMS3626,CRMS3626_3,54.0,348.0
+CRMS_Database,CRMS3650,CRMS3650_1,54.0,422.0
+CRMS_Database,CRMS3650,CRMS3650_2,54.0,422.0
+CRMS_Database,CRMS3650,CRMS3650_3,54.0,422.0
+CRMS_Database,CRMS3784,CRMS3784_1,55.0,429.0
+CRMS_Database,CRMS3784,CRMS3784_2,55.0,429.0
+CRMS_Database,CRMS3784,CRMS3784_3,55.0,429.0
+CRMS_Database,CRMS4107,CRMS4107_1,56.0,372.0
+CRMS_Database,CRMS4107,CRMS4107_2,56.0,372.0
+CRMS_Database,CRMS4107,CRMS4107_3,56.0,372.0
+CRMS_Database,CRMS0114,CRMS0114_1,56.0,494.0
+CRMS_Database,CRMS0114,CRMS0114_2,56.0,494.0
+CRMS_Database,CRMS0114,CRMS0114_3,56.0,494.0
+CRMS_Database,CRMS0115,CRMS0115_1,56.0,465.0
+CRMS_Database,CRMS0115,CRMS0115_2,56.0,465.0
+CRMS_Database,CRMS0115,CRMS0115_3,56.0,465.0
+CRMS_Database,CRMS0117,CRMS0117_1,56.0,479.0
+CRMS_Database,CRMS0117,CRMS0117_2,56.0,479.0
+CRMS_Database,CRMS0117,CRMS0117_3,56.0,479.0
+CRMS_Database,CRMS0118,CRMS0118_1,57.0,302.0
+CRMS_Database,CRMS0118,CRMS0118_2,57.0,302.0
+CRMS_Database,CRMS0118,CRMS0118_3,57.0,302.0
+CRMS_Database,CRMS0119,CRMS0119_1,51.0,422.0
+CRMS_Database,CRMS0119,CRMS0119_2,51.0,422.0
+CRMS_Database,CRMS0119,CRMS0119_3,51.0,422.0
+CRMS_Database,CRMS0121,CRMS0121_1,59.0,548.0
+CRMS_Database,CRMS0121,CRMS0121_2,59.0,548.0
+CRMS_Database,CRMS0121,CRMS0121_3,59.0,548.0
+CRMS_Database,CRMS0125,CRMS0125_1,57.0,487.0
+CRMS_Database,CRMS0125,CRMS0125_2,57.0,487.0
+CRMS_Database,CRMS0125,CRMS0125_3,57.0,487.0
+CRMS_Database,CRMS0128,CRMS0128_1,59.0,507.0
+CRMS_Database,CRMS0128,CRMS0128_2,59.0,507.0
+CRMS_Database,CRMS0128,CRMS0128_3,59.0,507.0
+CRMS_Database,CRMS0129,CRMS0129_1,53.0,362.0
+CRMS_Database,CRMS0129,CRMS0129_2,53.0,362.0
+CRMS_Database,CRMS0129,CRMS0129_3,53.0,362.0
+CRMS_Database,CRMS0131,CRMS0131_1,55.0,543.0
+CRMS_Database,CRMS0131,CRMS0131_2,55.0,543.0
+CRMS_Database,CRMS0131,CRMS0131_3,55.0,543.0
+CRMS_Database,CRMS0132,CRMS0132_1,55.0,521.0
+CRMS_Database,CRMS0132,CRMS0132_2,55.0,521.0
+CRMS_Database,CRMS0132,CRMS0132_3,55.0,521.0
+CRMS_Database,CRMS0135,CRMS0135_1,,
+CRMS_Database,CRMS0135,CRMS0135_2,,
+CRMS_Database,CRMS0135,CRMS0135_3,,
+CRMS_Database,CRMS0136,CRMS0136_1,54.0,554.0
+CRMS_Database,CRMS0136,CRMS0136_2,54.0,554.0
+CRMS_Database,CRMS0136,CRMS0136_3,54.0,554.0
+CRMS_Database,CRMS0139,CRMS0139_1,55.0,335.0
+CRMS_Database,CRMS0139,CRMS0139_2,55.0,335.0
+CRMS_Database,CRMS0139,CRMS0139_3,55.0,335.0
+CRMS_Database,CRMS0146,CRMS0146_1,,
+CRMS_Database,CRMS0146,CRMS0146_2,,
+CRMS_Database,CRMS0146,CRMS0146_3,,
+CRMS_Database,CRMS0147,CRMS0147_1,55.0,421.0
+CRMS_Database,CRMS0147,CRMS0147_2,55.0,421.0
+CRMS_Database,CRMS0147,CRMS0147_3,55.0,421.0
+CRMS_Database,CRMS0148,CRMS0148_1,54.0,432.0
+CRMS_Database,CRMS0148,CRMS0148_2,54.0,432.0
+CRMS_Database,CRMS0148,CRMS0148_3,54.0,432.0
+CRMS_Database,CRMS0154,CRMS0154_1,,
+CRMS_Database,CRMS0154,CRMS0154_2,,
+CRMS_Database,CRMS0154,CRMS0154_3,,
+CRMS_Database,CRMS0156,CRMS0156_1,,
+CRMS_Database,CRMS0156,CRMS0156_2,,
+CRMS_Database,CRMS0156,CRMS0156_3,,
+CRMS_Database,CRMS0157,CRMS0157_1,,
+CRMS_Database,CRMS0157,CRMS0157_2,,
+CRMS_Database,CRMS0157,CRMS0157_3,,
+CRMS_Database,CRMS0159,CRMS0159_1,,
+CRMS_Database,CRMS0159,CRMS0159_2,,
+CRMS_Database,CRMS0159,CRMS0159_3,,
+CRMS_Database,CRMS0161,CRMS0161_1,55.0,270.0
+CRMS_Database,CRMS0161,CRMS0161_2,55.0,270.0
+CRMS_Database,CRMS0161,CRMS0161_3,55.0,270.0
+CRMS_Database,CRMS0162,CRMS0162_1,55.0,225.0
+CRMS_Database,CRMS0162,CRMS0162_2,55.0,225.0
+CRMS_Database,CRMS0162,CRMS0162_3,55.0,225.0
+CRMS_Database,CRMS0163,CRMS0163_1,,
+CRMS_Database,CRMS0163,CRMS0163_2,,
+CRMS_Database,CRMS0163,CRMS0163_3,,
+CRMS_Database,CRMS0171,CRMS0171_1,,
+CRMS_Database,CRMS0171,CRMS0171_2,,
+CRMS_Database,CRMS0171,CRMS0171_3,,
+CRMS_Database,CRMS0172,CRMS0172_1,,
+CRMS_Database,CRMS0172,CRMS0172_2,,
+CRMS_Database,CRMS0172,CRMS0172_3,,
+CRMS_Database,CRMS0173,CRMS0173_1,,
+CRMS_Database,CRMS0173,CRMS0173_2,,
+CRMS_Database,CRMS0173,CRMS0173_3,,
+CRMS_Database,CRMS0174,CRMS0174_1,,
+CRMS_Database,CRMS0174,CRMS0174_2,,
+CRMS_Database,CRMS0174,CRMS0174_3,,
+CRMS_Database,CRMS0176,CRMS0176_1,,
+CRMS_Database,CRMS0176,CRMS0176_2,,
+CRMS_Database,CRMS0176,CRMS0176_3,,
+CRMS_Database,CRMS0179,CRMS0179_1,,
+CRMS_Database,CRMS0179,CRMS0179_2,,
+CRMS_Database,CRMS0179,CRMS0179_3,,
+CRMS_Database,CRMS0181,CRMS0181_1,,
+CRMS_Database,CRMS0181,CRMS0181_2,,
+CRMS_Database,CRMS0181,CRMS0181_3,,
+CRMS_Database,CRMS0209,CRMS0209_1,50.0,393.0
+CRMS_Database,CRMS0209,CRMS0209_2,50.0,393.0
+CRMS_Database,CRMS0209,CRMS0209_3,50.0,393.0
+CRMS_Database,CRMS0224,CRMS0224_1,54.0,431.0
+CRMS_Database,CRMS0224,CRMS0224_2,54.0,431.0
+CRMS_Database,CRMS0224,CRMS0224_3,54.0,431.0
+CRMS_Database,CRMS0226,CRMS0226_1,53.0,473.0
+CRMS_Database,CRMS0226,CRMS0226_2,53.0,473.0
+CRMS_Database,CRMS0226,CRMS0226_3,53.0,473.0
+CRMS_Database,CRMS0237,CRMS0237_1,53.0,447.0
+CRMS_Database,CRMS0237,CRMS0237_2,53.0,447.0
+CRMS_Database,CRMS0237,CRMS0237_3,53.0,447.0
+CRMS_Database,CRMS0258,CRMS0258_1,,
+CRMS_Database,CRMS0258,CRMS0258_2,,
+CRMS_Database,CRMS0258,CRMS0258_3,,
+CRMS_Database,CRMS0260,CRMS0260_1,55.0,474.0
+CRMS_Database,CRMS0260,CRMS0260_2,55.0,474.0
+CRMS_Database,CRMS0260,CRMS0260_3,55.0,474.0
+CRMS_Database,CRMS0263,CRMS0263_1,,
+CRMS_Database,CRMS0263,CRMS0263_2,,
+CRMS_Database,CRMS0263,CRMS0263_3,,
+CRMS_Database,CRMS0272,CRMS0272_1,,
+CRMS_Database,CRMS0272,CRMS0272_2,,
+CRMS_Database,CRMS0272,CRMS0272_3,,
+CRMS_Database,CRMS0276,CRMS0276_1,54.0,575.0
+CRMS_Database,CRMS0276,CRMS0276_2,54.0,575.0
+CRMS_Database,CRMS0276,CRMS0276_3,54.0,575.0
+CRMS_Database,CRMS0282,CRMS0282_1,52.0,385.0
+CRMS_Database,CRMS0282,CRMS0282_2,52.0,385.0
+CRMS_Database,CRMS0282,CRMS0282_3,52.0,385.0
+CRMS_Database,CRMS0287,CRMS0287_1,57.0,551.0
+CRMS_Database,CRMS0287,CRMS0287_2,57.0,551.0
+CRMS_Database,CRMS0287,CRMS0287_3,57.0,551.0
+CRMS_Database,CRMS2608,CRMS2608_1,56.0,258.0
+CRMS_Database,CRMS2608,CRMS2608_2,56.0,258.0
+CRMS_Database,CRMS2608,CRMS2608_3,56.0,258.0
+CRMS_Database,CRMS2614,CRMS2614_1,,
+CRMS_Database,CRMS2614,CRMS2614_2,,
+CRMS_Database,CRMS2614,CRMS2614_3,,
+CRMS_Database,CRMS2627,CRMS2627_1,53.0,238.0
+CRMS_Database,CRMS2627,CRMS2627_2,53.0,238.0
+CRMS_Database,CRMS2627,CRMS2627_3,53.0,238.0
+CRMS_Database,CRMS2634,CRMS2634_1,,
+CRMS_Database,CRMS2634,CRMS2634_2,,
+CRMS_Database,CRMS2634,CRMS2634_3,,
+CRMS_Database,CRMS3601,CRMS3601_1,54.0,513.0
+CRMS_Database,CRMS3601,CRMS3601_2,54.0,513.0
+CRMS_Database,CRMS3601,CRMS3601_3,54.0,513.0
+CRMS_Database,CRMS3617,CRMS3617_1,54.0,504.0
+CRMS_Database,CRMS3617,CRMS3617_2,54.0,504.0
+CRMS_Database,CRMS3617,CRMS3617_3,54.0,504.0
+CRMS_Database,CRMS3680,CRMS3680_1,53.0,391.0
+CRMS_Database,CRMS3680,CRMS3680_2,53.0,391.0
+CRMS_Database,CRMS3680,CRMS3680_3,53.0,391.0
+CRMS_Database,CRMS4448,CRMS4448_1,,
+CRMS_Database,CRMS4448,CRMS4448_2,,
+CRMS_Database,CRMS4448,CRMS4448_3,,
+CRMS_Database,CRMS4529,CRMS4529_1,52.0,389.0
+CRMS_Database,CRMS4529,CRMS4529_2,52.0,389.0
+CRMS_Database,CRMS4529,CRMS4529_3,52.0,389.0
+CRMS_Database,CRMS4626,CRMS4626_1,,
+CRMS_Database,CRMS4626,CRMS4626_2,,
+CRMS_Database,CRMS4626,CRMS4626_3,,
+CRMS_Database,CRMS0003,CRMS0003_1,,
+CRMS_Database,CRMS0003,CRMS0003_2,,
+CRMS_Database,CRMS0003,CRMS0003_3,,
+CRMS_Database,CRMS0108,CRMS0108_1,55.0,485.0
+CRMS_Database,CRMS0108,CRMS0108_2,55.0,485.0
+CRMS_Database,CRMS0108,CRMS0108_3,55.0,485.0
+CRMS_Database,CRMS0120,CRMS0120_1,60.0,471.0
+CRMS_Database,CRMS0120,CRMS0120_2,60.0,471.0
+CRMS_Database,CRMS0120,CRMS0120_3,60.0,471.0
+CRMS_Database,CRMS1024,CRMS1024_1,54.0,467.0
+CRMS_Database,CRMS1024,CRMS1024_2,54.0,467.0
+CRMS_Database,CRMS1024,CRMS1024_3,54.0,467.0
+CRMS_Database,CRMS1069,CRMS1069_1,54.0,411.0
+CRMS_Database,CRMS1069,CRMS1069_2,54.0,411.0
+CRMS_Database,CRMS1069,CRMS1069_3,54.0,411.0
+CRMS_Database,CRMS3639,CRMS3639_1,55.0,425.0
+CRMS_Database,CRMS3639,CRMS3639_2,55.0,425.0
+CRMS_Database,CRMS3639,CRMS3639_3,55.0,425.0
+CRMS_Database,CRMS3641,CRMS3641_1,56.0,460.0
+CRMS_Database,CRMS3641,CRMS3641_2,56.0,460.0
+CRMS_Database,CRMS3641,CRMS3641_3,56.0,460.0
+CRMS_Database,CRMS3800,CRMS3800_1,,
+CRMS_Database,CRMS3800,CRMS3800_2,,
+CRMS_Database,CRMS3800,CRMS3800_3,,
+CRMS_Database,CRMS4355,CRMS4355_1,59.0,466.0
+CRMS_Database,CRMS4355,CRMS4355_2,59.0,466.0
+CRMS_Database,CRMS4355,CRMS4355_3,59.0,466.0
+CRMS_Database,CRMS4548,CRMS4548_1,55.0,454.0
+CRMS_Database,CRMS4548,CRMS4548_2,55.0,454.0
+CRMS_Database,CRMS4548,CRMS4548_3,55.0,454.0
+CRMS_Database,CRMS4551,CRMS4551_1,54.0,430.0
+CRMS_Database,CRMS4551,CRMS4551_2,54.0,430.0
+CRMS_Database,CRMS4551,CRMS4551_3,54.0,430.0
+CRMS_Database,CRMS4557,CRMS4557_1,54.0,503.0
+CRMS_Database,CRMS4557,CRMS4557_2,54.0,503.0
+CRMS_Database,CRMS4557,CRMS4557_3,54.0,503.0
+CRMS_Database,CRMS4572,CRMS4572_1,56.0,405.0
+CRMS_Database,CRMS4572,CRMS4572_2,56.0,405.0
+CRMS_Database,CRMS4572,CRMS4572_3,56.0,405.0
+CRMS_Database,CRMS4596,CRMS4596_1,56.0,392.0
+CRMS_Database,CRMS4596,CRMS4596_2,56.0,392.0
+CRMS_Database,CRMS4596,CRMS4596_3,56.0,392.0
+CRMS_Database,CRMS2830,CRMS2830_1,52.0,502.0
+CRMS_Database,CRMS2830,CRMS2830_2,52.0,502.0
+CRMS_Database,CRMS2830,CRMS2830_3,52.0,502.0
+CRMS_Database,CRMS6299,CRMS6299_1,58.0,538.0
+CRMS_Database,CRMS6299,CRMS6299_2,58.0,538.0
+CRMS_Database,CRMS6299,CRMS6299_3,58.0,538.0
+CRMS_Database,CRMS0033,CRMS0033_1,58.0,472.0
+CRMS_Database,CRMS0033,CRMS0033_2,58.0,472.0
+CRMS_Database,CRMS0033,CRMS0033_3,58.0,472.0
+CRMS_Database,CRMS0461,CRMS0461_1,51.0,395.0
+CRMS_Database,CRMS0461,CRMS0461_2,51.0,395.0
+CRMS_Database,CRMS0461,CRMS0461_3,51.0,395.0
+CRMS_Database,CRMS0463,CRMS0463_1,,
+CRMS_Database,CRMS0463,CRMS0463_2,,
+CRMS_Database,CRMS0463,CRMS0463_3,,
+CRMS_Database,CRMS0464,CRMS0464_1,55.0,376.0
+CRMS_Database,CRMS0464,CRMS0464_2,55.0,376.0
+CRMS_Database,CRMS0464,CRMS0464_3,55.0,376.0
+CRMS_Database,CRMS0465,CRMS0465_1,50.0,392.0
+CRMS_Database,CRMS0465,CRMS0465_2,50.0,392.0
+CRMS_Database,CRMS0465,CRMS0465_3,50.0,392.0
+CRMS_Database,CRMS0479,CRMS0479_1,,
+CRMS_Database,CRMS0479,CRMS0479_2,,
+CRMS_Database,CRMS0479,CRMS0479_3,,
+CRMS_Database,CRMS0482,CRMS0482_1,54.0,407.0
+CRMS_Database,CRMS0482,CRMS0482_2,54.0,407.0
+CRMS_Database,CRMS0482,CRMS0482_3,54.0,407.0
+CRMS_Database,CRMS0488,CRMS0488_1,51.0,354.0
+CRMS_Database,CRMS0488,CRMS0488_2,51.0,354.0
+CRMS_Database,CRMS0488,CRMS0488_3,51.0,354.0
+CRMS_Database,CRMS0489,CRMS0489_1,,
+CRMS_Database,CRMS0489,CRMS0489_2,,
+CRMS_Database,CRMS0489,CRMS0489_3,,
+CRMS_Database,CRMS0490,CRMS0490_1,58.0,355.0
+CRMS_Database,CRMS0490,CRMS0490_2,58.0,355.0
+CRMS_Database,CRMS0490,CRMS0490_3,58.0,355.0
+CRMS_Database,CRMS0493,CRMS0493_1,,
+CRMS_Database,CRMS0493,CRMS0493_2,,
+CRMS_Database,CRMS0493,CRMS0493_3,,
+CRMS_Database,CRMS0494,CRMS0494_1,57.0,354.0
+CRMS_Database,CRMS0494,CRMS0494_2,57.0,354.0
+CRMS_Database,CRMS0494,CRMS0494_3,57.0,354.0
+CRMS_Database,CRMS0496,CRMS0496_1,51.0,312.0
+CRMS_Database,CRMS0496,CRMS0496_2,51.0,312.0
+CRMS_Database,CRMS0496,CRMS0496_3,51.0,312.0
+CRMS_Database,CRMS0517,CRMS0517_1,,
+CRMS_Database,CRMS0517,CRMS0517_2,,
+CRMS_Database,CRMS0517,CRMS0517_3,,
+CRMS_Database,CRMS0527,CRMS0527_1,57.0,315.0
+CRMS_Database,CRMS0527,CRMS0527_2,57.0,315.0
+CRMS_Database,CRMS0527,CRMS0527_3,57.0,315.0
+CRMS_Database,CRMS0543,CRMS0543_1,52.0,345.0
+CRMS_Database,CRMS0543,CRMS0543_2,52.0,345.0
+CRMS_Database,CRMS0543,CRMS0543_3,52.0,345.0
+CRMS_Database,CRMS0544,CRMS0544_1,56.0,328.0
+CRMS_Database,CRMS0544,CRMS0544_2,56.0,328.0
+CRMS_Database,CRMS0544,CRMS0544_3,56.0,328.0
+CRMS_Database,CRMS0545,CRMS0545_1,52.0,373.0
+CRMS_Database,CRMS0545,CRMS0545_2,52.0,373.0
+CRMS_Database,CRMS0545,CRMS0545_3,52.0,373.0
+CRMS_Database,CRMS0550,CRMS0550_1,53.0,320.0
+CRMS_Database,CRMS0550,CRMS0550_2,53.0,320.0
+CRMS_Database,CRMS0550,CRMS0550_3,53.0,320.0
+CRMS_Database,CRMS0551,CRMS0551_1,57.0,370.0
+CRMS_Database,CRMS0551,CRMS0551_2,57.0,370.0
+CRMS_Database,CRMS0551,CRMS0551_3,57.0,370.0
+CRMS_Database,CRMS2568,CRMS2568_1,49.0,375.0
+CRMS_Database,CRMS2568,CRMS2568_2,49.0,375.0
+CRMS_Database,CRMS2568,CRMS2568_3,49.0,375.0
+CRMS_Database,CRMS4014,CRMS4014_1,53.0,380.0
+CRMS_Database,CRMS4014,CRMS4014_2,53.0,380.0
+CRMS_Database,CRMS4014,CRMS4014_3,53.0,380.0
+CRMS_Database,CRMS4016,CRMS4016_1,55.0,343.0
+CRMS_Database,CRMS4016,CRMS4016_2,55.0,343.0
+CRMS_Database,CRMS4016,CRMS4016_3,55.0,343.0
+CRMS_Database,CRMS4779,CRMS4779_1,50.0,380.0
+CRMS_Database,CRMS4779,CRMS4779_2,50.0,380.0
+CRMS_Database,CRMS4779,CRMS4779_3,50.0,380.0
+CRMS_Database,CRMS4782,CRMS4782_1,52.0,350.0
+CRMS_Database,CRMS4782,CRMS4782_2,52.0,350.0
+CRMS_Database,CRMS4782,CRMS4782_3,52.0,350.0
+CRMS_Database,CRMS4808,CRMS4808_1,50.0,338.0
+CRMS_Database,CRMS4808,CRMS4808_2,50.0,338.0
+CRMS_Database,CRMS4808,CRMS4808_3,50.0,338.0
+CRMS_Database,CRMS4809,CRMS4809_1,51.0,362.0
+CRMS_Database,CRMS4809,CRMS4809_2,51.0,362.0
+CRMS_Database,CRMS4809,CRMS4809_3,51.0,362.0
+CRMS_Database,CRMS4900,CRMS4900_1,54.0,388.0
+CRMS_Database,CRMS4900,CRMS4900_2,54.0,388.0
+CRMS_Database,CRMS4900,CRMS4900_3,54.0,388.0
+CRMS_Database,CRMS4938,CRMS4938_1,53.0,373.0
+CRMS_Database,CRMS4938,CRMS4938_2,53.0,373.0
+CRMS_Database,CRMS4938,CRMS4938_3,53.0,373.0
+CRMS_Database,CRMS5003,CRMS5003_1,51.0,389.0
+CRMS_Database,CRMS5003,CRMS5003_2,51.0,389.0
+CRMS_Database,CRMS5003,CRMS5003_3,51.0,389.0
+CRMS_Database,CRMS6008,CRMS6008_1,49.0,361.0
+CRMS_Database,CRMS6008,CRMS6008_2,49.0,361.0
+CRMS_Database,CRMS6008,CRMS6008_3,49.0,361.0
+CRMS_Database,CRMS6038,CRMS6038_1,52.0,384.0
+CRMS_Database,CRMS6038,CRMS6038_2,52.0,384.0
+CRMS_Database,CRMS6038,CRMS6038_3,52.0,384.0
+CRMS_Database,CRMS6042,CRMS6042_1,52.0,350.0
+CRMS_Database,CRMS6042,CRMS6042_2,52.0,350.0
+CRMS_Database,CRMS6042,CRMS6042_3,52.0,350.0
+CRMS_Database,CRMS0006,CRMS0006_1,,
+CRMS_Database,CRMS0006,CRMS0006_2,,
+CRMS_Database,CRMS0006,CRMS0006_3,,
+CRMS_Database,CRMS0035,CRMS0035_1,57.0,392.0
+CRMS_Database,CRMS0035,CRMS0035_2,57.0,392.0
+CRMS_Database,CRMS0035,CRMS0035_3,57.0,392.0
+CRMS_Database,CRMS2854,CRMS2854_1,52.0,425.0
+CRMS_Database,CRMS2854,CRMS2854_2,52.0,425.0
+CRMS_Database,CRMS2854,CRMS2854_3,52.0,425.0
+CRMS_Database,CRMS3667,CRMS3667_1,56.0,414.0
+CRMS_Database,CRMS3667,CRMS3667_2,56.0,414.0
+CRMS_Database,CRMS3667,CRMS3667_3,56.0,414.0
+CRMS_Database,CRMS4094,CRMS4094_1,53.0,389.0
+CRMS_Database,CRMS4094,CRMS4094_2,53.0,389.0
+CRMS_Database,CRMS4094,CRMS4094_3,53.0,389.0
+CRMS_Database,CRMS4110,CRMS4110_1,56.0,416.0
+CRMS_Database,CRMS4110,CRMS4110_2,56.0,416.0
+CRMS_Database,CRMS4110,CRMS4110_3,56.0,416.0
+CRMS_Database,CRMS4406,CRMS4406_1,52.0,401.0
+CRMS_Database,CRMS4406,CRMS4406_2,52.0,401.0
+CRMS_Database,CRMS4406,CRMS4406_3,52.0,401.0
+CRMS_Database,CRMS4407,CRMS4407_1,56.0,374.0
+CRMS_Database,CRMS4407,CRMS4407_2,56.0,374.0
+CRMS_Database,CRMS4407,CRMS4407_3,56.0,374.0
+CRMS_Database,CRMS0030,CRMS0030_1,58.0,422.0
+CRMS_Database,CRMS0030,CRMS0030_2,58.0,422.0
+CRMS_Database,CRMS0030,CRMS0030_3,58.0,422.0
+CRMS_Database,CRMS0034,CRMS0034_1,58.0,494.0
+CRMS_Database,CRMS0034,CRMS0034_2,58.0,494.0
+CRMS_Database,CRMS0034,CRMS0034_3,58.0,494.0
+CRMS_Database,CRMS0103,CRMS0103_1,55.0,415.0
+CRMS_Database,CRMS0103,CRMS0103_2,55.0,415.0
+CRMS_Database,CRMS0103,CRMS0103_3,55.0,415.0
+CRMS_Database,CRMS6209,CRMS6209_1,55.0,413.0
+CRMS_Database,CRMS6209,CRMS6209_2,55.0,413.0
+CRMS_Database,CRMS6209,CRMS6209_3,55.0,413.0
+CRMS_Database,CRMS0290,CRMS0290_1,56.0,477.0
+CRMS_Database,CRMS0290,CRMS0290_2,56.0,477.0
+CRMS_Database,CRMS0290,CRMS0290_3,56.0,477.0
+CRMS_Database,CRMS0293,CRMS0293_1,55.0,403.0
+CRMS_Database,CRMS0293,CRMS0293_2,55.0,403.0
+CRMS_Database,CRMS0293,CRMS0293_3,55.0,403.0
+CRMS_Database,CRMS0294,CRMS0294_1,58.0,523.0
+CRMS_Database,CRMS0294,CRMS0294_2,58.0,523.0
+CRMS_Database,CRMS0294,CRMS0294_3,58.0,523.0
+CRMS_Database,CRMS0296,CRMS0296_1,58.0,523.0
+CRMS_Database,CRMS0296,CRMS0296_2,58.0,523.0
+CRMS_Database,CRMS0296,CRMS0296_3,58.0,523.0
+CRMS_Database,CRMS0301,CRMS0301_1,53.0,405.0
+CRMS_Database,CRMS0301,CRMS0301_2,53.0,405.0
+CRMS_Database,CRMS0301,CRMS0301_3,53.0,405.0
+CRMS_Database,CRMS0302,CRMS0302_1,,
+CRMS_Database,CRMS0302,CRMS0302_2,,
+CRMS_Database,CRMS0302,CRMS0302_3,,

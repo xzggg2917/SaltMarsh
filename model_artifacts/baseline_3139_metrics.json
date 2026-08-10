@@ -1,0 +1,63 @@
+{
+  "model": "RandomForestRegressor",
+  "n_estimators": 300,
+  "min_samples_leaf": 5,
+  "random_state": 42,
+  "features": [
+    "latitude",
+    "longitude",
+    "MAT",
+    "MAP",
+    "pH",
+    "Clay"
+  ],
+  "target": "soc_0_30cm_mg_ha",
+  "data": {
+    "n_total": 3400,
+    "n_train": 2720,
+    "n_test": 680
+  },
+  "performance": {
+    "train": {
+      "r2": 0.7348383674461361,
+      "rmse": 30.598911527618164,
+      "mae": 17.41157711687012
+    },
+    "test": {
+      "r2": 0.4804951170809908,
+      "rmse": 49.567165139327145,
+      "mae": 25.577917557475697
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "longitude",
+      "importance": 0.3194133104556684
+    },
+    {
+      "feature": "latitude",
+      "importance": 0.21243913987765736
+    },
+    {
+      "feature": "pH",
+      "importance": 0.20929478271043722
+    },
+    {
+      "feature": "MAT",
+      "importance": 0.13583667593160106
+    },
+    {
+      "feature": "MAP",
+      "importance": 0.08216657038584539
+    },
+    {
+      "feature": "Clay",
+      "importance": 0.04084952063879055
+    }
+  ],
+  "paper_target": {
+    "r2": 0.729,
+    "rmse": 47.6,
+    "n_samples": 3139
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "regression": {
+    "target": "SOCD_r",
+    "n_samples": 39,
+    "r2": -0.7122558006855915,
+    "rmse": 0.007715113555460682,
+    "mae": 0.005908133333333357
+  },
+  "classification": {
+    "target": "rest_type",
+    "n_samples": 53,
+    "accuracy": 0.7857142857142857
+  },
+  "reg_features": [
+    "longitude",
+    "latitude",
+    "MAT",
+    "MSR",
+    "MTR",
+    "wetland_type",
+    "climate_zone",
+    "rest_type",
+    "metric",
+    "YAR"
+  ],
+  "clf_features": [
+    "longitude",
+    "latitude",
+    "MAT",
+    "MSR",
+    "MTR",
+    "wetland_type",
+    "climate_zone",
+    "metric",
+    "YAR"
+  ]
+}

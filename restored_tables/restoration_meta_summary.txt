@@ -1,0 +1,1 @@
+{'all_rows': 53, 'complete_rows': 49, 'complete_socd_rows': 32, 'complete_soc_rows': 17, 'by_rest_type': {'vegetation_replanting': 33, 'substrate_modification': 16, 'hydrological_restoration': 4}, 'by_wetland_type': {'mangrove': 38, 'salt_marsh': 14, nan: 1}, 'by_climate_zone': {'tropical_subtropical': 35, 'temperate': 18}}

@@ -1,0 +1,88 @@
+{
+  "metrics": {
+    "target": "soc_density_proxy",
+    "n_samples": 7225,
+    "test_r2": 0.9674363657603678,
+    "test_rmse": 71.45521796930808,
+    "test_mae": 34.83136395504918,
+    "cv": [
+      {
+        "fold": 1,
+        "r2": 0.9487304512631982,
+        "rmse": 82.9420318312137,
+        "mae": 49.11313654302664,
+        "n_val": 1086
+      },
+      {
+        "fold": 2,
+        "r2": 0.9124745572004511,
+        "rmse": 137.5367302374856,
+        "mae": 65.781052733464,
+        "n_val": 1086
+      },
+      {
+        "fold": 3,
+        "r2": 0.9503170655256643,
+        "rmse": 81.88831832585484,
+        "mae": 37.95305841263801,
+        "n_val": 1086
+      },
+      {
+        "fold": 4,
+        "r2": 0.9178589521530275,
+        "rmse": 88.51410696280001,
+        "mae": 44.570448027134866,
+        "n_val": 1086
+      },
+      {
+        "fold": 5,
+        "r2": 0.884308228736266,
+        "rmse": 106.01070891105068,
+        "mae": 65.88569971054824,
+        "n_val": 1085
+      }
+    ]
+  },
+  "features": [
+    "mean_bulk_density",
+    "mean_fraction_carbon",
+    "latitude",
+    "longitude",
+    "elevation",
+    "depth_bottom",
+    "n_layers"
+  ],
+  "shap": {
+    "mean_abs_shap": [
+      {
+        "feature": "depth_bottom",
+        "mean_abs_shap": 223.36030573748883
+      },
+      {
+        "feature": "mean_fraction_carbon",
+        "mean_abs_shap": 168.25654229843022
+      },
+      {
+        "feature": "mean_bulk_density",
+        "mean_abs_shap": 62.59979839886489
+      },
+      {
+        "feature": "latitude",
+        "mean_abs_shap": 2.137486799024345
+      },
+      {
+        "feature": "longitude",
+        "mean_abs_shap": 1.8842283050294202
+      },
+      {
+        "feature": "n_layers",
+        "mean_abs_shap": 0.3368776310550174
+      },
+      {
+        "feature": "elevation",
+        "mean_abs_shap": 0.10658540767737001
+      }
+    ],
+    "test_rows": 1796
+  }
+}

@@ -1,0 +1,76 @@
+sheet,n_min,depth_cond,unique_site_ids
+All,3,any,172
+All,3,surface_only,5
+All,3,<=5,22
+All,3,<=10,43
+All,3,<=30,161
+All,4,any,152
+All,4,surface_only,2
+All,4,<=5,11
+All,4,<=10,28
+All,4,<=30,144
+All,5,any,138
+All,5,surface_only,2
+All,5,<=5,9
+All,5,<=10,26
+All,5,<=30,130
+All,6,any,126
+All,6,surface_only,2
+All,6,<=5,2
+All,6,<=10,18
+All,6,<=30,118
+All,10,any,74
+All,10,surface_only,1
+All,10,<=5,1
+All,10,<=10,5
+All,10,<=30,67
+Supplementary Data 4,3,any,136
+Supplementary Data 4,3,surface_only,5
+Supplementary Data 4,3,<=5,22
+Supplementary Data 4,3,<=10,30
+Supplementary Data 4,3,<=30,128
+Supplementary Data 4,4,any,119
+Supplementary Data 4,4,surface_only,2
+Supplementary Data 4,4,<=5,11
+Supplementary Data 4,4,<=10,15
+Supplementary Data 4,4,<=30,111
+Supplementary Data 4,5,any,108
+Supplementary Data 4,5,surface_only,2
+Supplementary Data 4,5,<=5,9
+Supplementary Data 4,5,<=10,13
+Supplementary Data 4,5,<=30,100
+Supplementary Data 4,6,any,98
+Supplementary Data 4,6,surface_only,2
+Supplementary Data 4,6,<=5,2
+Supplementary Data 4,6,<=10,6
+Supplementary Data 4,6,<=30,90
+Supplementary Data 4,10,any,56
+Supplementary Data 4,10,surface_only,1
+Supplementary Data 4,10,<=5,1
+Supplementary Data 4,10,<=10,4
+Supplementary Data 4,10,<=30,49
+Supplementary Data 3,3,any,47
+Supplementary Data 3,3,surface_only,0
+Supplementary Data 3,3,<=5,0
+Supplementary Data 3,3,<=10,13
+Supplementary Data 3,3,<=30,44
+Supplementary Data 3,4,any,43
+Supplementary Data 3,4,surface_only,0
+Supplementary Data 3,4,<=5,0
+Supplementary Data 3,4,<=10,13
+Supplementary Data 3,4,<=30,43
+Supplementary Data 3,5,any,40
+Supplementary Data 3,5,surface_only,0
+Supplementary Data 3,5,<=5,0
+Supplementary Data 3,5,<=10,13
+Supplementary Data 3,5,<=30,40
+Supplementary Data 3,6,any,38
+Supplementary Data 3,6,surface_only,0
+Supplementary Data 3,6,<=5,0
+Supplementary Data 3,6,<=10,12
+Supplementary Data 3,6,<=30,38
+Supplementary Data 3,10,any,19
+Supplementary Data 3,10,surface_only,0
+Supplementary Data 3,10,<=5,0
+Supplementary Data 3,10,<=10,1
+Supplementary Data 3,10,<=30,19

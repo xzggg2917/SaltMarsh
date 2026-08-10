@@ -1,0 +1,395 @@
+﻿ref_no,natural_or_restored,rest_category,c_acc,c_acc_sd,c_acc_type
+190,natural,,0.45,0.034641016,LOI & CHN combi with 210Pb
+190,natural,,0.17,0.017320508,LOI & CHN combi with 210Pb
+190,natural,,0.091,,LOI & CHN combi with average 210Pb from other sites
+190,natural,,0.29,0.034641016,LOI & CHN combi with 210Pb
+190,natural,,0.153,,LOI & CHN combi with average 210Pb from other sites
+190,natural,,0.056,,LOI & CHN combi with average 210Pb from other sites
+371,restored,multi_method,0.7,0.19,elemental analyser and 210Pb
+371,restored,excavation,2.8,0.9,elemental analyser and 210Pb
+408,natural,,4.2,0.5,surificial accumulation on plates over 1 year 
+408,natural,,6.6,0.8,surificial accumulation on plates over 1 year 
+664,natural,,4.9,,
+664,natural,,0.3,,
+821,natural,,0.00014,0.0,%OC and 210Pb
+821,natural,,0.0002,0.0,%OC and 210Pb
+821,natural,,0.00019,0.0,%OC and 210Pb
+821,natural,,0.00015,0.0,%OC and 210Pb
+1078,natural,,0.186,0.013,CHN & 210Pb
+1078,natural,,0.46,0.04,CHN & 210Pb
+1078,natural,,0.56,0.07,CHN & 210Pb
+1078,natural,,0.28,0.03,CHN & 210Pb
+1078,natural,,0.134,0.017,CHN & 210Pb
+1078,natural,,0.201,0.015,CHN & 210Pb
+1078,natural,,0.55,0.02,CHN & 210Pb
+1078,natural,,0.18,0.012,CHN & 210Pb
+1127,natural,,1.3381,,Average SET & 210Pb with LOI & CHN combi method
+1127,natural,,0.5054,,Average SET & 210Pb with LOI & CHN combi method
+1127,natural,,1.16535,,Average SET & 210Pb with LOI & CHN combi method
+1127,natural,,0.9297,,Average SET & 210Pb with LOI & CHN combi method
+1127,natural,,1.34715,,Average SET & 210Pb with LOI & CHN combi method
+1127,natural,,1.64805,,Average SET & 210Pb with LOI & CHN combi method
+1127,natural,,4.21905,,Average SET & 210Pb with LOI & CHN combi method
+1127,natural,,2.08005,,Average SET & 210Pb with LOI & CHN combi method
+1127,restored,tidal_reintroduction,3.1023,,Average SET & 210Pb with LOI & CHN combi method
+1127,restored,tidal_reintroduction,4.8096,,Average SET & 210Pb with LOI & CHN combi method
+1127,restored,tidal_reintroduction,1.7094,,Average SET & 210Pb with LOI & CHN combi method
+1127,restored,tidal_reintroduction,3.0472,,Average SET & 210Pb with LOI & CHN combi method
+1485,natural,,0.32,,210Pb with LOI & CHN combi method
+1485,natural,,0.65,,210Pb with LOI & CHN combi method
+1485,natural,,0.36,,210Pb with LOI & CHN combi method
+1485,natural,,0.63,,210Pb with LOI & CHN combi method
+2697,natural,,0.62,0.32,mass spec & 210Pb
+2769,natural,,0.9223,0.0258,LOI conversion & feldspar marker
+2769,natural,,0.4855,0.01,LOI conversion & feldspar marker
+2769,natural,,0.1993,0.0266,LOI conversion & feldspar marker
+2769,natural,,1.1572,0.136,LOI conversion & feldspar marker
+2852,natural,,1.366,1.616,LOI & CHN combi with 210Pb
+2852,natural,,1.981,2.289,LOI & CHN combi with 210Pb
+2896,natural,,0.2917,0.091221233,CHN & 210Pb or historical reconstruction
+2922,natural,,1.3905,2.638,CHN & 210pb
+3430,restored,multi_method,2.06,,burial
+3970,restored,artificial_structures,17.27620087,,accumulation
+3970,natural,,21.67030568,,accumulation
+3970,restored,multi_method,19.48689956,,accumulation
+4331,natural,,0.4764,0.055037037,flux into sediment
+4536,restored,tidal_reintroduction,0.54,0.27,accumulation
+4536,restored,multi_method,0.933333333,0.4163332,accumulation
+4596,natural,,0.07,0.0,burial
+4596,natural,,0.045,0.007071068,burial
+4961,natural,,4.79,,sequestration
+4961,natural,,1.64,,sequestration
+4961,natural,,2.06,,sequestration
+4961,natural,,2.04,,sequestration
+4961,natural,,2.3,,sequestration
+4961,natural,,1.04,,sequestration
+4961,natural,,1.86,,sequestration
+4961,natural,,1.04,,sequestration
+4961,natural,,2.72,,sequestration
+4961,natural,,1.5,,sequestration
+4961,natural,,1.16,,sequestration
+4961,natural,,0.6,,sequestration
+4961,natural,,0.88,,sequestration
+4961,natural,,0.3,,sequestration
+4961,natural,,2.69,,sequestration
+4961,natural,,2.07,,sequestration
+4961,natural,,1.51,,sequestration
+4961,natural,,1.24,,sequestration
+4961,natural,,0.92,,sequestration
+4961,natural,,1.41,,sequestration
+4961,natural,,1.01,,sequestration
+4961,natural,,2.11,,sequestration
+4961,natural,,1.98,,sequestration
+4961,natural,,0.28,,sequestration
+4961,natural,,0.68,,sequestration
+4961,natural,,2.68,,sequestration
+4961,natural,,1.06,,sequestration
+4961,natural,,1.36,,sequestration
+4961,natural,,1.54,,sequestration
+4961,natural,,1.17,,sequestration
+4961,natural,,3.48,,sequestration
+4961,natural,,4.19,,sequestration
+4961,natural,,5.03,,sequestration
+4961,natural,,1.39,,sequestration
+4961,natural,,1.95,,sequestration
+4961,natural,,0.95,,sequestration
+4961,natural,,2.54,,sequestration
+4961,natural,,2.56,,sequestration
+4961,natural,,1.35,,sequestration
+4961,natural,,2.23,,sequestration
+4961,natural,,2.12,,sequestration
+4961,natural,,4.4,,sequestration
+4961,natural,,1.94,,sequestration
+4961,natural,,2.03,,sequestration
+4961,natural,,1.83,,sequestration
+4961,natural,,2.6,,sequestration
+4961,natural,,2.04,,sequestration
+4961,natural,,1.44,,sequestration
+4961,natural,,1.79,,sequestration
+4961,natural,,2.4,,sequestration
+4961,natural,,1.56,,sequestration
+4961,natural,,1.16,,sequestration
+4961,natural,,3.37,,sequestration
+4961,natural,,2.09,,sequestration
+4961,natural,,1.46,,sequestration
+4961,natural,,1.53,,sequestration
+4961,natural,,1.88,,sequestration
+4961,natural,,1.03,,sequestration
+4961,natural,,0.99,,sequestration
+4961,natural,,1.41,,sequestration
+4961,natural,,1.42,,sequestration
+4961,natural,,1.48,,sequestration
+4961,natural,,3.02,,sequestration
+4961,natural,,3.07,,sequestration
+4961,natural,,2.09,,sequestration
+4961,natural,,1.61,,sequestration
+4961,natural,,1.09,,sequestration
+4961,natural,,0.81,,sequestration
+4961,natural,,1.22,,sequestration
+4961,natural,,1.0,,sequestration
+5601,natural,,1.275862069,,
+5601,natural,,0.965517241,,
+5601,natural,,1.896551724,,
+5601,natural,,18.55172414,,
+5601,natural,,2.75862069,,
+5601,natural,,17.96551724,,
+5601,natural,,19.17241379,,
+5653,natural,,0.16,0.034641016,sequestration
+5935,natural,,1.41,,accumulation
+5935,natural,,1.0,,accumulation
+5935,natural,,1.02,,accumulation
+6179,restored,sediment_addition,1.31,1.576166235,accumulation
+6179,restored,sediment_addition,0.75,0.121243557,accumulation
+6179,restored,sediment_addition,4.3,0.45033321,accumulation
+6179,restored,sediment_addition,1.24,0.831384388,accumulation
+6179,restored,sediment_addition,2.14,1.247076581,accumulation
+6179,natural,,2.34,0.658179307,accumulation
+6280,natural,,0.297,,burial
+6280,natural,,0.422,,burial
+6363,natural,,2.72,,accumulation
+6363,natural,,3.95,,accumulation
+6363,natural,,4.35,,accumulation
+6363,natural,,2.26,,accumulation
+6363,natural,,0.39,,accumulation
+6363,natural,,2.19,,accumulation
+6363,natural,,0.32,,accumulation
+6363,natural,,0.99,,accumulation
+6363,natural,,0.49,,accumulation
+6363,natural,,2.97,,accumulation
+6363,natural,,0.53,,accumulation
+6363,natural,,2.93,,accumulation
+6363,natural,,1.42,,accumulation
+6363,natural,,3.24,,accumulation
+7034,natural,,1.29,0.5,storage per year
+7110,restored,sediment_addition_and_vegetation_planting,3.6865,,soil C storage rate
+7443,restored,tidal_reintroduction,1.64,0.54,accumulation
+7443,natural,tidal_reintroduction,1.34,0.19,accumulation
+7469,restored,accretion_enhancement,1.49,,sequestration
+8391,natural,,0.094,,C burial rate
+8391,natural,,0.06,,C burial rate
+8391,natural,,0.051,,C burial rate
+8391,natural,,0.031,,C burial rate
+8391,natural,,0.12,,C burial rate
+8391,natural,,0.112,,C burial rate
+8570,natural,,1.5,,C accretion
+8570,natural,,2.2,,C accretion
+8570,natural,,3.4,,C accretion
+8570,natural,,5.5,,C accretion
+8836,natural,,0.950682314,,soil C storage per year
+8836,natural,,0.950682314,,soil C storage per year
+8836,natural,,0.950682314,,soil C storage per year
+8836,natural,,0.950682314,,soil C storage per year
+8836,natural,,0.950682314,,soil C storage per year
+8836,natural,,0.950682314,,soil C storage per year
+9001,natural,,1.1,0.005,burial
+9011,restored,tidal_reintroduction,29.36708861,,accumulation
+9011,restored,tidal_reintroduction,5.632911392,,accumulation
+9011,restored,tidal_reintroduction,17.65822785,,accumulation
+9011,restored,tidal_reintroduction,7.405063291,,accumulation
+9011,restored,tidal_reintroduction,7.721518987,,accumulation
+9011,restored,tidal_reintroduction,13.10126582,,accumulation
+9862,natural,,1.095,0.36,CHN & 210Pb
+9862,natural,,0.957,0.514,CHN & 210Pb
+9862,natural,,0.495,0.248,CHN & 210Pb
+9862,natural,,0.652,0.286,CHN & 210Pb
+10193,natural,,11.315,8.0355284,depostion on filter and CHN analysis
+10193,natural,,10.22,3.942450592,depostion on filter and CHN analysis
+10193,natural,,61.22875,21.94734812,depostion on filter and CHN analysis
+10723,natural,,5.75,,
+10723,natural,,3.8,,
+10723,natural,,1.75,,
+11312,natural,,2.028,0.367695526,
+11312,natural,,3.12,0.441234631,
+11312,natural,,3.978,1.066317026,
+11312,natural,,2.236,0.367695526,
+11312,natural,,3.276,0.0,
+11312,natural,,1.43,0.404465079,
+11312,natural,,4.654,0.036769553,
+11312,natural,,4.16,0.220617316,
+11312,natural,,5.72,0.0,
+11312,natural,,1.612,0.220617316,
+11312,natural,,1.976,0.0,
+11312,natural,,1.872,0.0,
+11312,natural,,1.482,0.183847763,
+11312,natural,,1.274,0.036769553,
+11312,natural,,1.612,0.367695526,
+11312,natural,,1.17,0.110308658,
+11312,natural,,0.962,0.183847763,
+11312,natural,,1.014,0.330925974,
+12028,natural,,2.5948,,
+12028,natural,,2.0748,,
+12028,natural,,2.2308,,
+12028,natural,artificial_structures,0.7072,,
+12028,natural,artificial_structures,0.9516,,
+12028,natural,artificial_structures,1.1804,,
+12028,natural,artificial_structures,0.8944,,
+12028,natural,artificial_structures,2.028,,
+12028,natural,artificial_structures,1.2168,,
+12028,natural,,2.366,,
+12028,natural,,1.9604,,
+12028,natural,,1.1596,,
+12322,natural,,3.59,0.72,
+13372,natural,,0.84,,Mean 1900-2012
+13554,natural,,1.078886311,0.05,
+13554,natural,,1.232018561,0.04,
+13554,natural,,1.498839907,0.08,
+15219,restored,tidal_reintroduction,1.125,0.163363093,CHN and SET
+15250,natural,,2.356,0.209303607,CHN & 210Pb/137Cs
+15250,natural,,2.962,0.560028571,CHN & 210Pb/137Cs
+16059,restored,artificial_structures,3.98,,
+16059,restored,artificial_structures,5.08,,
+16059,restored,artificial_structures,4.14,,
+16059,restored,artificial_structures,5.53,,
+16059,restored,artificial_structures,3.86,,
+16059,restored,artificial_structures,5.56,,
+16059,restored,artificial_structures,5.42,,
+16059,restored,artificial_structures,4.78,,
+17088,natural,,1.14628821,,
+17088,restored,tidal_reintroduction,0.944323144,,
+17088,restored,tidal_reintroduction,0.33569869,,
+17121,natural,,1.2365,0.491439213,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,1.374,0.28991378,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,1.3415,0.249608694,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,0.797,0.240416306,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,1.046,0.188090404,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,0.9395,0.089802561,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,1.4935,0.539522474,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,0.4635,0.084145707,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,0.7115,0.260922402,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,0.724,0.216374675,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,0.6185,0.06151829,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,0.5335,0.075660426,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,1.1885,0.325976226,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,0.759,0.055154329,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,0.889,0.026870058,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,1.467,0.199404112,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,1.179,,Mean of estimates based on 137Cs and 210Pb
+17121,natural,,1.025,,Mean of estimates based on 137Cs and 210Pb
+17553,natural,,2.5415,,
+17553,natural,,0.7116,,
+17553,natural,,0.4473,,
+17553,natural,,1.6345,,
+17553,natural,,1.1755,,
+17553,natural,,1.0784,,
+17553,natural,,0.9142,,
+17553,natural,,0.9144,,
+17553,natural,,0.9476,,
+17553,natural,,1.1786,,
+18488,natural,,1.19,,sequestration
+18488,natural,,1.54,,sequestration
+18559,natural,,0.00156714,,sequestration
+18559,natural,,0.002727893,,sequestration
+19092,natural,,0.490909091,0.246844549,accumulation
+19092,natural,,1.389090909,0.406264987,accumulation
+19092,natural,,0.785454545,0.22627417,accumulation
+19092,natural,,0.476363636,0.169705627,accumulation
+19092,natural,,0.269090909,0.113137085,accumulation
+19092,natural,,0.425454545,0.195418601,accumulation
+19176,natural,,2.18,,retention
+19176,natural,,2.13,,retention
+19176,natural,,3.3,,retention
+19176,natural,,7.5,,retention
+19739,natural,,0.39,0.041,accumulation
+19955,natural,,0.64,,sequestration
+20013,natural,,0.33,,accumulation
+20013,restored,sediment_addition_and_vegetation_planting,0.99,,accumulation
+20013,natural,,0.43,,accumulation
+20013,restored,sediment_addition_and_vegetation_planting,0.39,,accumulation
+20013,natural,,0.3,,accumulation
+20013,restored,sediment_addition_and_vegetation_planting,0.27,,accumulation
+20013,natural,,1.1,,accumulation
+20013,restored,sediment_addition_and_vegetation_planting,0.18,,accumulation
+20013,natural,,0.01,,accumulation
+20013,restored,sediment_addition_and_vegetation_planting,0.62,,accumulation
+20013,restored,sediment_addition_and_vegetation_planting,0.21,,accumulation
+20013,natural,,0.075,,accumulation
+20013,restored,sediment_addition_and_vegetation_planting,0.34,,accumulation
+20013,natural,,0.77,,accumulation
+20013,restored,sediment_addition_and_vegetation_planting,0.39,,accumulation
+20098,natural,,2.2048,0.4264,ORGANIC accumulation
+20098,natural,,3.1408,0.4316,ORGANIC accumulation
+20098,natural,,3.2136,1.3572,ORGANIC accumulation
+20098,natural,,2.8184,1.1284,ORGANIC accumulation
+21581,natural,,27.25,,137Cs dating
+21581,natural,,11.11,,137Cs dating
+21581,natural,,0.0004,,137Cs dating
+21581,natural,,0.0003,,137Cs dating
+21581,natural,,0.0004,,137Cs dating
+21581,natural,,0.0004,,137Cs dating
+21581,natural,,0.0003,,137Cs dating
+21581,natural,,0.0003,,137Cs dating
+21698,natural,,0.145294118,,
+21698,natural,,0.537931034,,
+22256,natural,,4.0,1.0,
+22256,natural,,4.0,1.0,
+22897,natural,,0.589,0.163232962,accumulation
+22897,natural,,0.213,0.105095195,accumulation
+22897,natural,,1.455,0.433797188,accumulation
+22897,natural,,1.065,0.152052622,accumulation
+23614,natural,,1.05,,burial
+23614,natural,,0.96,,burial
+23944,natural,,8.9232,,OM accumulation
+23944,natural,,8.2888,,OM accumulation
+23944,natural,,5.356,,OM accumulation
+23944,natural,,8.5436,,OM accumulation
+24705,natural,,0.71,,accumulation
+24705,restored,tidal_reintroduction,0.8,,accumulation
+24182,natural,,1.508,,OM accumulation
+24182,natural,,1.872,,OM accumulation
+24182,natural,,2.08,,OM accumulation
+24182,natural,,1.3,,OM accumulation
+24182,natural,,1.56,,OM accumulation
+24182,natural,,2.236,,OM accumulation
+24182,restored,tidal_reintroduction,1.976,,OM accumulation
+24182,restored,tidal_reintroduction,1.976,,OM accumulation
+24995,natural,,0.39,,accumulation
+24995,natural,,1.94,,accumulation
+24995,natural,,0.76,,accumulation
+24995,natural,,1.88,,accumulation
+25394,restored,freshwater_reintroduction,1.1336,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,10.712,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,5.278,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,3.1824,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,6.2504,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,4.3524,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,3.2188,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,2.6936,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,7.0408,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,3.8428,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,5.1272,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,2.0644,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,2.7456,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,2.2048,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,0.0,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,1.9812,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,0.0,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,2.4492,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,2.4648,,ORGANIC MATTER accumulation
+25394,restored,freshwater_reintroduction,3.5932,,ORGANIC MATTER accumulation
+25721,restored,freshwater_reintroduction,2.1112,,ORGANIC MATTER accumulation
+25721,restored,freshwater_reintroduction,1.2324,,ORGANIC MATTER accumulation
+25721,restored,freshwater_reintroduction,1.5704,,ORGANIC MATTER accumulation
+25721,restored,freshwater_reintroduction,1.83,,accumulation
+26142,natural,,1.165,1.075,accumulation
+26142,natural,,1.005,0.935,accumulation
+26142,natural,,0.645,1.645,accumulation
+27169,natural,,0.139344262,0.086939358,accumulation
+27169,natural,,0.299180328,,accumulation
+27169,natural,,0.278688525,,accumulation
+27169,natural,,0.327868852,,accumulation
+27169,natural,,0.471311475,,accumulation
+27169,natural,,0.254098361,0.202858503,accumulation
+27169,natural,,1.106557377,0.133307016,accumulation
+27169,natural,,1.37295082,0.266614032,accumulation
+27169,natural,,0.319672131,0.0,accumulation
+29181,restored,tidal_reintroduction,36.6,,
+29182,restored,tidal_reintroduction,4.66,,
+29182,restored,tidal_reintroduction,4.36,,
+29182,restored,tidal_reintroduction,2.21,,
+29182,restored,tidal_reintroduction,6.8,,
+29182,restored,tidal_reintroduction,6.99,,
+29182,restored,tidal_reintroduction,3.75,,
+29182,restored,tidal_reintroduction,5.0,,
+29182,restored,tidal_reintroduction,2.92,,
+29182,restored,tidal_reintroduction,6.13,,
+29182,restored,tidal_reintroduction,2.24,,

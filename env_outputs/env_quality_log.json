@@ -1,0 +1,32 @@
+{
+  "before": {
+    "rows": 16712,
+    "missing_MAT": 4189,
+    "missing_rate_MAT": 0.25065820966969843,
+    "out_of_range_MAT": 0,
+    "missing_MAP": 4189,
+    "missing_rate_MAP": 0.25065820966969843,
+    "out_of_range_MAP": 0,
+    "missing_pH": 15721,
+    "missing_rate_pH": 0.9407012924844423,
+    "out_of_range_pH": 0,
+    "missing_Clay": 15721,
+    "missing_rate_Clay": 0.9407012924844423,
+    "out_of_range_Clay": 0
+  },
+  "after": {
+    "rows": 16712,
+    "missing_MAT": 0,
+    "missing_rate_MAT": 0.0,
+    "out_of_range_MAT": 0,
+    "missing_MAP": 0,
+    "missing_rate_MAP": 0.0,
+    "out_of_range_MAP": 0,
+    "missing_pH": 0,
+    "missing_rate_pH": 0.0,
+    "out_of_range_pH": 0,
+    "missing_Clay": 0,
+    "missing_rate_Clay": 0.0,
+    "out_of_range_Clay": 0
+  }
+}

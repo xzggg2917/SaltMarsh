@@ -11,6 +11,7 @@ env/
 venv/
 ENV/
 .venv
+.venv*/
 
 # IDE
 .vscode/
@@ -29,3 +30,37 @@ Thumbs.db
 # Data files (optional - uncomment if needed)
 # *.csv
 # *.parquet
+
+# Local research data and generated outputs
+/tables/
+/data/*
+/baseline_3139/
+/env_outputs/
+/restored_tables/
+/model_artifacts/
+/supplementary_tables/
+/figures_final/
+/figure_combine/
+/First/
+/reviewer_1/
+/revision/
+/archive/
+*.bib
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.pdf
+*.docx
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+*.joblib
+
+# The single curated input required to reproduce model training
+!/data/
+!/data/README.md
+!/data/modeling_dataset.csv

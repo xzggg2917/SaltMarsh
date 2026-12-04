@@ -1,14 +1,10 @@
 from __future__ import annotations
 
-"""Fetch environmental covariates for CCN cores.
+"""Fetch environmental covariates for coastal-wetland soil cores.
 
-This script reconstructs the baseline covariates used in the paper:
-- MAT and MAP from WorldClim v2.1
-- pH and clay from SoilGrids v2.0
-- salinity from CMEMS (placeholder: exact product access may vary)
-
-It is designed for batch execution with resume support.
-Outputs are written to ./env_outputs/
+The script retrieves MAT and MAP from WorldClim and soil properties from
+SoilGrids. It supports resumable batch execution and writes local outputs to
+``env_outputs``.
 """
 
 from pathlib import Path

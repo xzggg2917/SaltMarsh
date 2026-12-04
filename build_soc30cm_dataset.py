@@ -104,7 +104,7 @@ def main():
         on=["study_id", "site_id", "core_id"], how="left"
     )
 
-    # Add paper-style filter flags
+    # Add dataset selection flags
     core["has_30cm_soc"] = core["soc_0_30cm_mg_ha"].notna()
     core["is_blue_carbon_habitat"] = core["habitat"].isin(["mangrove", "marsh"])
     core["keep_baseline"] = core["is_blue_carbon_habitat"] & core["has_30cm_soc"]
@@ -124,16 +124,6 @@ def main():
     analysis = core[[c for c in analysis_cols if c in core.columns]].copy()
     analysis = analysis[analysis.get("keep_baseline", True)].copy()
     analysis.to_csv(OUT / "ccn_analysis_30cm_restored.csv", index=False)
-
-    # Optional: a compact table for the desktop app
-    compact = analysis.rename(columns={
-        "latitude": "Latitude",
-        "longitude": "Longitude",
-        "soc_0_30cm_mg_ha": "SOC_0_30cm",
-        "bd_weighted_mean_g_cm3": "BulkDensity",
-        "carbon_pct_weighted_mean": "CarbonPct",
-    })
-    compact.to_csv(OUT / "software_display_30cm.csv", index=False)
 
     print("Wrote restored 30 cm SOC tables to", OUT)
     print("Intervals:", intervals.shape)

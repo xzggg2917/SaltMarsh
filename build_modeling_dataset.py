@@ -1,27 +1,22 @@
-"""
-创建完整的随机森林建模数据集
-
-整合 baseline_3139 核心数据与环境协变量
-按照论文表5的6个变量构建最终建模数据集
-"""
+"""Assemble the core-level dataset used by the Random Forest model."""
 
 from pathlib import Path
 import pandas as pd
 import numpy as np
 
 BASE = Path(__file__).resolve().parent
-OUT = BASE / "baseline_3139"
+DATA_DIR = BASE / "data"
+DATA_DIR.mkdir(exist_ok=True)
 
-# 1. 读取baseline数据（3,410 cores）
-baseline = pd.read_csv(OUT / "baseline_3139_cores.csv")
+# 1. Load core-level SOC data.
+baseline = pd.read_csv(DATA_DIR / "source_cores.csv")
 print(f"[1] Baseline数据: {len(baseline):,} cores")
 
 # 2. 读取环境变量数据
 env = pd.read_csv(BASE / "env_outputs" / "ccn_cores_with_env.csv", low_memory=False)
 print(f"[2] 环境数据: {len(env):,} cores")
 
-# 3. 提取论文使用的6个建模变量
-# 论文表5: latitude, longitude, MAT, MAP, pH, Clay
+# 3. Select model predictors.
 env_vars = env[['core_id', 'MAT', 'MAP', 'pH', 'Clay']].copy()
 
 # 4. 合并
@@ -60,49 +55,6 @@ for var in ['MAT', 'MAP', 'pH', 'Clay']:
     print(f"  {var}: {modeling_final[var].min():.2f} ~ {modeling_final[var].max():.2f}")
 
 # 10. 导出
-output_file = OUT / "modeling_dataset_3139.csv"
+output_file = DATA_DIR / "modeling_dataset.csv"
 modeling_final.to_csv(output_file, index=False)
 print(f"\n✓ 已保存: {output_file}")
-print(f"  包含论文表5的所有6个建模变量（latitude, longitude, MAT, MAP, pH, Clay）")
-
-# 11. 生成描述文档
-readme_addition = f"""
-
-## 建模数据集
-
-### modeling_dataset_3139.csv
-- **样本数**: {len(modeling_final):,} cores
-- **变量数**: {len(model_cols)} 列
-
-**随机森林建模变量（论文表5）**：
-1. latitude (纬度)
-2. longitude (经度)
-3. MAT (年均温, °C) - NASA POWER
-4. MAP (年降水量, mm/yr) - NASA POWER
-5. pH (土壤pH, 0-5cm) - ISRIC SoilGrids v2.0
-6. Clay (黏粒含量, %, 0-5cm) - ISRIC SoilGrids v2.0
-
-**响应变量**：
-- soc_0_30cm_mg_ha (SOC密度, Mg C/ha, 0-30cm深度)
-
-**其他变量**：
-- core_id, study_id, site_id, habitat, country
-- bd_mean (平均容重, g/cm³)
-- carbon_pct_mean (平均碳含量, %)
-- elevation (海拔, m)
-- n_intervals (分层数)
-- study_year (研究年份)
-
-**数据完整性**：
-- 所有建模变量无缺失值
-- 所有cores有完整的环境协变量数据
-- 符合论文表5的数据要求
-
-**生成时间**: {pd.Timestamp.now().strftime('%Y-%m-%d %H:%M:%S')}
-"""
-
-readme_file = OUT / "README.md"
-with open(readme_file, 'a', encoding='utf-8') as f:
-    f.write(readme_addition)
-
-print(f"\n✓ 已更新: {readme_file}")

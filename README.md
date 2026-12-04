@@ -1,243 +1,50 @@
-# SaltMarsh: Blue Carbon Soil Organic Carbon Modeling
+# SaltMarsh SOC Modeling
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+Source code for preparing coastal-wetland soil data and training Random Forest
+models to estimate 0–30 cm soil organic carbon density.
 
-A machine learning framework for predicting soil organic carbon (SOC) stocks in coastal blue carbon ecosystems (salt marshes and mangroves) using Random Forest regression with environmental covariates.
+## Code
 
-## 📋 Project Overview
+- `build_soc30cm_dataset.py` and `scripts/data_processing/`: prepare core-level
+  SOC data.
+- `fetch_env_vars.py`, `build_final_covariates.py`, and
+  `fill_missing_soilgrids.py`: retrieve and prepare environmental predictors.
+- `build_modeling_dataset.py`: assemble the model input table.
+- `train_final_model.py`: train the Random Forest model and calculate feature
+  importance.
+- `scripts/modeling/global_spatial_validation.py`: compare global validation
+  schemes.
+- `scripts/modeling/us_scalability.py` and
+  `scripts/modeling/us_validation_metrics.py`: evaluate US-only validation
+  and learning curves.
+- `scripts/modeling/us_site_holdout_feature_importance.py`: calculate MDI,
+  SHAP, and permutation importance on the fixed site-independent US test set.
 
-This project develops predictive models for estimating soil organic carbon density (0-30 cm depth) in coastal wetlands using:
-- **Dataset**: 3,400 soil cores from the Coastal Carbon Network (CCN) database
-- **Ecosystems**: Salt marshes and mangroves globally
-- **Method**: Random Forest regression with SHAP interpretability
-- **Features**: Climate variables (MAT, MAP), soil properties (pH, Clay), and geographic coordinates
+## Local inputs
 
-## 🚀 Key Features
+The curated model input is provided as `data/modeling_dataset.csv`. It contains
+the core-level predictors and SOC target required to rerun model training;
+provenance and field definitions are in `data/README.md`.
 
-- **Data Processing Pipeline**: Automated workflows for data cleaning, environmental variable extraction, and dataset preparation
-- **Machine Learning Models**: Optimized Random Forest models with hyperparameter tuning
-- **SHAP Analysis**: Model interpretability and feature importance visualization
-- **Interactive GUI**: Desktop application for SOC prediction and data exploration
-- **Visualization Suite**: Comprehensive scripts for generating publication-quality figures
-- **Restoration Analysis**: Tools for analyzing carbon sequestration in restored wetlands
+## Run
 
-## 📊 Dataset
-
-### Data Source
-- **CCN Database v2024** (downloaded 2026-04-21)
-- **3,400 soil cores** from salt marshes and mangroves worldwide
-- **Depth range**: 0-30 cm
-- **SOC range**: 10.0 - 800.0 Mg C/ha
-
-### Environmental Covariates
-1. **Climate** (NASA POWER):
-   - Mean Annual Temperature (MAT, °C)
-   - Mean Annual Precipitation (MAP, mm/yr)
-
-2. **Soil Properties** (ISRIC SoilGrids v2.0):
-   - pH (0-5 cm depth)
-   - Clay content (%, 0-5 cm depth)
-
-3. **Geographic**:
-   - Latitude
-   - Longitude
-
-### Data Split
-- **Training set**: 2,719 cores (80%)
-- **Test set**: 680 cores (20%)
-- **Stratification**: Latitudinal bins to ensure geographic representation
-
-## 🛠️ Installation
-
-### Prerequisites
-- Python 3.8 or higher
-- pip package manager
-
-### Setup
-
-1. **Clone the repository**
 ```bash
-git clone https://github.com/xzggg2917/SaltMarsh.git
-cd SaltMarsh
-```
-
-2. **Create virtual environment** (recommended)
-```bash
-python -m venv .venv
-# On Windows:
-.venv\Scripts\activate
-# On macOS/Linux:
-source .venv/bin/activate
-```
-
-3. **Install dependencies**
-```bash
-pip install -r requirements.txt
-```
-
-## 📦 Project Structure
-
-```
-SaltMarsh/
-├── train_final_model.py          # Train final Random Forest model
-├── train_baseline_3139_rf.py     # Train baseline model
-├── build_modeling_dataset.py     # Prepare modeling dataset
-├── fetch_env_vars.py             # Extract environmental variables
-├── wetland_app.py                # GUI application
-│
-├── baseline_3139/                # Baseline dataset & documentation
-│   ├── modeling_dataset_3139.csv
-│   └── README.md
-│
-├── model_artifacts/              # Trained models & results
-│   ├── final_rf_model.joblib     # (local only, not in Git)
-│   ├── final_metrics.json
-│   ├── final_predictions.csv
-│   └── final_shap_values.csv
-│
-├── restored_tables/              # Restored wetland analysis
-├── scripts/                      # Visualization & processing scripts
-│   ├── visualization/
-│   ├── data_processing/
-│   └── generate_figure_*.py
-│
-└── tables/                       # Source data tables
-```
-
-## 🔬 Usage
-
-### 1. Build Modeling Dataset
-```bash
-python build_modeling_dataset.py
-```
-Generates the cleaned dataset with environmental covariates.
-
-### 2. Train the Model
-```bash
+python -m pip install -r requirements.txt
 python train_final_model.py
-```
-Trains the Random Forest model with optimized hyperparameters:
-- `random_state=25`
-- `min_samples_leaf=5`
-- Stratified sampling by latitude
-
-**Outputs**:
-- `model_artifacts/final_rf_model.joblib` - Trained model
-- `model_artifacts/final_metrics.json` - Performance metrics
-- `model_artifacts/final_predictions.csv` - Test set predictions
-- `model_artifacts/final_shap_values.csv` - SHAP values for interpretation
-
-### 3. Generate Visualizations
-```bash
-python scripts/generate_figure_S4.py  # SHAP summary plot
-python scripts/generate_figure_S5.py  # Feature importance
-# ... additional figure scripts available
+python scripts/modeling/global_spatial_validation.py
+python scripts/modeling/us_scalability.py
+python scripts/modeling/us_validation_metrics.py
+python scripts/modeling/us_site_holdout_feature_importance.py
 ```
 
-### 4. Launch GUI Application
-```bash
-python wetland_app.py
-```
-Interactive desktop application for:
-- SOC prediction from environmental inputs
-- Data visualization
-- Database exploration
+Training metrics, predictions, SHAP values, validation summaries, and fitted
+models are written to `model_artifacts/`, which is excluded from version
+control. The validation scripts use the included 3,399-core dataset directly.
+The optional raw-data preparation scripts require their source datasets and
+environmental rasters to be supplied separately; they are not needed to rerun
+the analyses from the included input table.
 
-## 📈 Model Performance
+## Requirements
 
-The final Random Forest model achieves:
-- **R² Score**: ~0.85 (test set)
-- **RMSE**: Competitive with literature benchmarks
-- **MAE**: Robust to outliers
-
-Key predictors (by SHAP importance):
-1. Latitude
-2. Mean Annual Temperature (MAT)
-3. Mean Annual Precipitation (MAP)
-4. Clay content
-5. pH
-6. Longitude
-
-## 🗂️ Key Scripts
-
-| Script | Description |
-|--------|-------------|
-| `train_final_model.py` | Train optimized Random Forest model |
-| `build_modeling_dataset.py` | Prepare modeling dataset from CCN data |
-| `fetch_env_vars.py` | Extract climate and soil variables |
-| `fill_missing_soilgrids.py` | Impute missing soil property data |
-| `build_soc30cm_dataset.py` | Calculate SOC stocks (0-30 cm) |
-| `rebuild_baseline_3139.py` | Rebuild baseline dataset |
-| `wetland_app.py` | Launch interactive GUI |
-
-## 📚 Data Files
-
-### Input Tables (`tables/`)
-- `CCN_cores.csv` - Core-level metadata
-- `CCN_depthseries.csv` - Depth-series measurements
-- `analysis_dataset.csv` - Processed analysis dataset
-
-### Output Tables (`restored_tables/`)
-- `restoration_meta_complete.csv` - Restored wetland metadata
-- `soc_30cm_core_summary.csv` - SOC summaries per core
-- `ccn_analysis_30cm_restored.csv` - Analysis-ready 30cm dataset
-
-## 🔧 Requirements
-
-Main dependencies:
-- `pandas` - Data manipulation
-- `numpy` - Numerical computing
-- `scikit-learn` - Machine learning
-- `shap` - Model interpretability
-- `matplotlib` - Visualization
-- `joblib` - Model serialization
-- `tkinter` - GUI (included with Python)
-
-See `requirements.txt` for full dependency list.
-
-## 📝 Citation
-
-If you use this code or dataset in your research, please cite:
-
-```bibtex
-@article{SaltMarsh2026,
-  title={Machine Learning Prediction of Soil Organic Carbon in Coastal Blue Carbon Ecosystems},
-  author={Your Name et al.},
-  journal={Journal Name},
-  year={2026},
-  note={GitHub: https://github.com/xzggg2917/SaltMarsh}
-}
-```
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to:
-- Report bugs via Issues
-- Suggest enhancements
-- Submit pull requests
-
-## 📧 Contact
-
-For questions or collaboration inquiries, please open an issue or contact the repository owner.
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Coastal Carbon Network (CCN)** for providing the soil core database
-- **NASA POWER** for climate data
-- **ISRIC SoilGrids v2.0** for soil property data
-- All contributors and collaborators
-
-## 📖 References
-
-- Coastal Carbon Network: [https://doi.org/10.25573/serc.7664244](https://doi.org/10.25573/serc.7664244)
-- SoilGrids: Poggio et al. (2021), *Scientific Data*
-- NASA POWER: [https://power.larc.nasa.gov/](https://power.larc.nasa.gov/)
-
----
-
-**Last Updated**: 2026-08-10
+Python 3.10 or newer. Install the packages imported by the scripts in your
+environment before running the relevant pipeline.
